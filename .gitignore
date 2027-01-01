@@ -1,0 +1,13 @@
+﻿# 本地密钥
+.env
+bench-agent/.env
+
+# 构建产物与二进制
+bench-agent/bin/
+bench-agent/build/
+
+# 运行时数据
+.dsh_trace/
+node_modules/
+__pycache__/
+*.pyc

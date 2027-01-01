@@ -1,0 +1,961 @@
+﻿id,cipher,cipher_zh,difficulty,category,key,plaintext,ciphertext,question,answer,answer_aliases
+CP-0001,polybius,波利比奥斯方阵,easy,city,{},AGENT MERCER WILL ARRIVE IN CAIRO ON OCTOBER NINETEEN WITH CODE WORD CRIMSON,11 22 15 33 44 / 32 15 42 13 15 42 / 52 24 31 31 / 11 42 42 24 51 15 / 24 33 / 13 11 24 42 34 / 34 33 / 34 13 44 34 12 15 42 / 33 24 33 15 44 15 15 33 / 52 24 44 23 / 13 34 14 15 / 52 34 42 14 / 13 42 24 32 43 34 33,"情报员截获了一段英文密文。
+采用波利比奥斯方阵（Polybius），5×5 方阵按行填入 A–Z（I/J 合并，共 25 个字母：A=11、B=12、C=13、D=14、E=15、F=21、……），每个字母用行列坐标两位数字表示，字母之间用空格分隔，单词之间用 / 分隔。
+密文：
+11 22 15 33 44 / 32 15 42 13 15 42 / 52 24 31 31 / 11 42 42 24 51 15 / 24 33 / 13 11 24 42 34 / 34 33 / 34 13 44 34 12 15 42 / 33 24 33 15 44 15 15 33 / 52 24 44 23 / 13 34 14 15 / 52 34 42 14 / 13 42 24 32 43 34 33
+
+根据解密后的情报，接头城市是哪里？ 请只给出解密文本中的英文城市名。",CAIRO,CAIRO | Cairo | 开罗
+CP-0002,substitution,单表替换密码,medium,codeword,"{""keyword"": ""FOREST""}",THE WORD QUARTZ MUST BE USED FOR THE NOVEMBER EIGHT DROP IN VIENNA,QBS WKNE MUFNQZ IUPQ OS UPSE TKN QBS JKVSIOSN SCABQ ENKL CJ VCSJJF,"请解读下面这段英文密文。
+采用单表替换密码，密钥词为 FOREST：将密钥词去重后放在最前，再把未出现的字母按 A–Z 顺序补在后面，得到 26 位密文字母表（与正常字母表按位置一一对应），空格保持不变。
+密文：
+QBS WKNE MUFNQZ IUPQ OS UPSE TKN QBS JKVSIOSN SCABQ ENKL CJ VCSJJF
+
+根据解密内容，接头暗号是哪个词？ 请只给出该英文口令词。",QUARTZ,QUARTZ | Quartz | 石英
+CP-0003,vigenere,维吉尼亚密码,medium,object,"{""keyword"": ""LANTERN""}",PALMER BOUGHT A RARE RING IN MADRID ON AUGUST THIRTEEN,AAYFII OZUTAX R ELRR KMET TN ZTHIVO OA TYXHDT GAMIGPEA,"请解读下面这段英文密文。
+采用维吉尼亚密码，密钥为 LANTERN；仅对字母按 A=0 循环移位加密，密钥字母依次循环使用，空格不参与移位。
+密文：
+AAYFII OZUTAX R ELRR KMET TN ZTHIVO OA TYXHDT GAMIGPEA
+
+解密文本中出现的物品名称是什么？ 请只给出该英文物品名称。",RING,RING | Ring | 戒指
+CP-0004,affine,仿射密码,medium,number,"{""a"": 9, ""b"": 7}",VAULT FIFTEEN IN QUITO OPENS WITH THE WORD COBALT,OHFCW ABAWRRU BU VFBWD DMRUN XBWS WSR XDEI ZDQHCW,"下面是一段被加密的英文情报。
+采用仿射密码，加密公式为 E(x) = (9x + 7) mod 26，其中 x 为明文字母序号（A=0），空格保持不变。
+密文：
+OHFCW ABAWRRU BU VFBWD DMRUN XBWS WSR XDEI ZDQHCW
+
+根据解密内容，保险库的编号是什么？ 请给出英文数词（也可写阿拉伯数字）。",FIFTEEN,FIFTEEN | Fifteen | 15
+CP-0005,morse,摩斯电码,easy,place,{},THE GUITAR IS STORED IN THE CASTLE BEHIND THE NORTH GATE IN BRUSSELS,- .... . / --. ..- .. - .- .-. / .. ... / ... - --- .-. . -.. / .. -. / - .... . / -.-. .- ... - .-.. . / -... . .... .. -. -.. / - .... . / -. --- .-. - .... / --. .- - . / .. -. / -... .-. ..- ... ... . .-.. ...,"请解读下面这段英文密文。
+采用摩斯电码，字母之间用空格分隔，单词之间用 / 分隔（. 表示点，- 表示划）。
+密文：
+- .... . / --. ..- .. - .- .-. / .. ... / ... - --- .-. . -.. / .. -. / - .... . / -.-. .- ... - .-.. . / -... . .... .. -. -.. / - .... . / -. --- .-. - .... / --. .- - . / .. -. / -... .-. ..- ... ... . .-.. ...
+
+根据解密内容，目标地点是哪个地方？ 请只给出该英文地点名称。",CASTLE,CASTLE | Castle | 城堡
+CP-0006,railfence,栅栏密码,medium,city,"{""rails"": 5}",AGENT NOLAN WILL ARRIVE IN QUITO ON JUNE TWENTY WITH CODE WORD PILGRIM,AL I  WEIGOALA NOOET ID PLENNLRE TNNWYTOW GN  IRVQI UETHCODRMTWIUJN RI,"请解读下面这段英文密文。
+采用栅栏密码（Z 字形），栏数为 5，空格作为普通字符参与排布。
+密文：
+AL I  WEIGOALA NOOET ID PLENNLRE TNNWYTOW GN  IRVQI UETHCODRMTWIUJN RI
+
+解密后，请找出文中出现的城市名。 请只给出解密文本中的英文城市名。",QUITO,QUITO | Quito | 基多
+CP-0007,polybius,波利比奥斯方阵,easy,number,{},THE CODE FOR VAULT SEVEN IS HIDDEN UNDER THE OLD TOWER,44 23 15 / 13 34 14 15 / 21 34 42 / 51 11 45 31 44 / 43 15 51 15 33 / 24 43 / 23 24 14 14 15 33 / 45 33 14 15 42 / 44 23 15 / 34 31 14 / 44 34 52 15 42,"下面是一段被加密的英文情报。
+采用波利比奥斯方阵（Polybius），5×5 方阵按行填入 A–Z（I/J 合并，共 25 个字母：A=11、B=12、C=13、D=14、E=15、F=21、……），每个字母用行列坐标两位数字表示，字母之间用空格分隔，单词之间用 / 分隔。
+密文：
+44 23 15 / 13 34 14 15 / 21 34 42 / 51 11 45 31 44 / 43 15 51 15 33 / 24 43 / 23 24 14 14 15 33 / 45 33 14 15 42 / 44 23 15 / 34 31 14 / 44 34 52 15 42
+
+根据解密内容，保险库的编号是什么？ 请给出英文数词（也可写阿拉伯数字）。",SEVEN,SEVEN | Seven | 7
+CP-0008,railfence,栅栏密码,medium,place,"{""rails"": 3}",THE CAMERA IS STORED IN THE MUSEUM BEHIND THE NORTH GATE IN CORK,TCRSO TMUEDERG CH AEAI TRDI H UEMBHN H OT AEI OKEM SENES ITNHTNR,"请解读下面这段英文密文。
+采用栅栏密码（Z 字形），栏数为 3，空格作为普通字符参与排布。
+密文：
+TCRSO TMUEDERG CH AEAI TRDI H UEMBHN H OT AEI OKEM SENES ITNHTNR
+
+解密后，文中提到的地点是哪里？ 请只给出该英文地点名称。",MUSEUM,MUSEUM | Museum | 博物馆
+CP-0009,columnar,列置换密码,medium,city,"{""keyword"": ""CHIRP""}",THE MEETING WILL TAKE PLACE AT THE TOWER IN WARSAW AT ELEVEN OCLOCK,TEGLEC T A L CHE   ETOIRAEOKETWTP HWNSTVCMNLKAT RWWENO IIALAEE A EL,"情报员截获了一段英文密文。
+采用列置换密码，密钥词为 CHIRP：将文本（空格作为普通字符）按行写入 5 列的方阵，再按密钥词字母的字母顺序依次从上到下读出各列，按此顺序拼接得到密文。
+密文：
+TEGLEC T A L CHE   ETOIRAEOKETWTP HWNSTVCMNLKAT RWWENO IIALAEE A EL
+
+解密后，请找出文中出现的城市名。 请只给出解密文本中的英文城市名。",WARSAW,WARSAW | Warsaw | 华沙
+CP-0010,playfair,普莱费尔密码,hard,date,"{""keyword"": ""PLAYFAIR""}",THE INSPECTION AT THE VIADUCT IN ZURICH BEGINS ON MARCH FIVE,QMNEOTINDSRNQPSZQMGUBPIZDSEUUVBRBKIHEROTQOHFBDMARUKU,"情报员截获了一段英文密文。
+采用普莱费尔密码（Playfair），密钥词为 PLAYFAIR：用密钥词构造 5×5 方阵（I/J 合并，密钥词去重后按字母序补足其余字母），加密前去掉空格，按双字母规则（同行右移、同列下移、异行异列取对角）加密，相同字母成对时中间及末尾不足时补 X。解密结果为连续字母（无空格）。
+密文：
+QMNEOTINDSRNQPSZQMGUBPIZDSEUUVBRBKIHEROTQOHFBDMARUKU
+
+密文解密后，提到的具体日期（月与日）是哪天？ 请按“月份 日期”的英文写法给出答案（例如 MARCH SEVEN）。",MARCH FIVE,MARCH FIVE | March Five | 3月5日 | MARCH 5 | 5 MARCH | 5 March | MARCHFIVE
+CP-0011,morse,摩斯电码,easy,city,{},AGENT FLEMING WILL ARRIVE IN MUMBAI ON JUNE TEN WITH CODE WORD SUMMIT,.- --. . -. - / ..-. .-.. . -- .. -. --. / .-- .. .-.. .-.. / .- .-. .-. .. ...- . / .. -. / -- ..- -- -... .- .. / --- -. / .--- ..- -. . / - . -. / .-- .. - .... / -.-. --- -.. . / .-- --- .-. -.. / ... ..- -- -- .. -,"下面是一段被加密的英文情报。
+采用摩斯电码，字母之间用空格分隔，单词之间用 / 分隔（. 表示点，- 表示划）。
+密文：
+.- --. . -. - / ..-. .-.. . -- .. -. --. / .-- .. .-.. .-.. / .- .-. .-. .. ...- . / .. -. / -- ..- -- -... .- .. / --- -. / .--- ..- -. . / - . -. / .-- .. - .... / -.-. --- -.. . / .-- --- .-. -.. / ... ..- -- -- .. -
+
+根据解密后的情报，接头城市是哪里？ 请只给出解密文本中的英文城市名。",MUMBAI,MUMBAI | Mumbai | 孟买
+CP-0012,substitution,单表替换密码,medium,city,"{""keyword"": ""PYRAMID""}",PLEASE SEND THE PENDANT TO SULLIVAN IN DENVER BEFORE JANUARY NINETEEN,LGMPQM QMJA SBM LMJAPJS SK QTGGCUPJ CJ AMJUMO YMIKOM EPJTPOX JCJMSMMJ,"情报员截获了一段英文密文。
+采用单表替换密码，密钥词为 PYRAMID：将密钥词去重后放在最前，再把未出现的字母按 A–Z 顺序补在后面，得到 26 位密文字母表（与正常字母表按位置一一对应），空格保持不变。
+密文：
+LGMPQM QMJA SBM LMJAPJS SK QTGGCUPJ CJ AMJUMO YMIKOM EPJTPOX JCJMSMMJ
+
+根据解密后的情报，接头城市是哪里？ 请只给出解密文本中的英文城市名。",DENVER,DENVER | Denver | 丹佛
+CP-0013,polybius,波利比奥斯方阵,easy,surname,{},FLEMING WILL GUARD THE CAMERA UNTIL THE AUGUST FIFTEEN DEADLINE,21 31 15 32 24 33 22 / 52 24 31 31 / 22 45 11 42 14 / 44 23 15 / 13 11 32 15 42 11 / 45 33 44 24 31 / 44 23 15 / 11 45 22 45 43 44 / 21 24 21 44 15 15 33 / 14 15 11 14 31 24 33 15,"以下是一段经过古典密码处理的英文便条。
+采用波利比奥斯方阵（Polybius），5×5 方阵按行填入 A–Z（I/J 合并，共 25 个字母：A=11、B=12、C=13、D=14、E=15、F=21、……），每个字母用行列坐标两位数字表示，字母之间用空格分隔，单词之间用 / 分隔。
+密文：
+21 31 15 32 24 33 22 / 52 24 31 31 / 22 45 11 42 14 / 44 23 15 / 13 11 32 15 42 11 / 45 33 44 24 31 / 44 23 15 / 11 45 22 45 43 44 / 21 24 21 44 15 15 33 / 14 15 11 14 31 24 33 15
+
+根据解密内容，负责人的姓氏是？ 请只给出解密文本中的英文姓氏。",FLEMING,FLEMING | Fleming | 弗莱明
+CP-0014,railfence,栅栏密码,medium,date,"{""rails"": 5}",THE SHIPMENT LEAVES THE BRIDGE ON SEPTEMBER SIX BEFORE SEVEN IN THE MORNING,TMVBNBBETIHPEAE RO ME ESV HNNEINESEI SERXF ENERG HTL HDEET IOENI OS TGPSR M,"下面是一段被加密的英文情报。
+采用栅栏密码（Z 字形），栏数为 5，空格作为普通字符参与排布。
+密文：
+TMVBNBBETIHPEAE RO ME ESV HNNEINESEI SERXF ENERG HTL HDEET IOENI OS TGPSR M
+
+解密后，文中约定的日期是什么？ 请按“月份 日期”的英文写法给出答案（例如 MARCH SEVEN）。",SEPTEMBER SIX,SEPTEMBER SIX | September Six | 9月6日 | SEPTEMBER 6 | 6 SEPTEMBER | 6 September | SEPTEMBERSIX
+CP-0015,atbash,埃特巴什码,easy,surname,{},HAYES WILL GUARD THE CAMERA UNTIL THE NOVEMBER EIGHTEEN DEADLINE,SZBVH DROO TFZIW GSV XZNVIZ FMGRO GSV MLEVNYVI VRTSGVVM WVZWORMV,"情报员截获了一段英文密文。
+采用埃特巴什码（Atbash），即 A↔Z、B↔Y、C↔X，依此类推，空格保持不变。
+密文：
+SZBVH DROO TFZIW GSV XZNVIZ FMGRO GSV MLEVNYVI VRTSGVVM WVZWORMV
+
+解密后，文中提到的人物姓氏是什么？ 请只给出解密文本中的英文姓氏。",HAYES,HAYES | Hayes | 海斯
+CP-0016,columnar,列置换密码,medium,city,"{""keyword"": ""NYMPH""}",AGENT REED WILL ARRIVE IN CANBERRA ON SEPTEMBER THREE WITH CODE WORD TEMPEST,TDLINB EBHWCWTSEEIR AR E EHEDPA   V EOPERIOOETNELRINASMT    EGRWAECRNTRETDRM,"下面是一段被加密的英文情报。
+采用列置换密码，密钥词为 NYMPH：将文本（空格作为普通字符）按行写入 5 列的方阵，再按密钥词字母的字母顺序依次从上到下读出各列，按此顺序拼接得到密文。
+密文：
+TDLINB EBHWCWTSEEIR AR E EHEDPA   V EOPERIOOETNELRINASMT    EGRWAECRNTRETDRM
+
+解密后，请找出文中出现的城市名。 请只给出解密文本中的英文城市名。",CANBERRA,CANBERRA | Canberra | 堪培拉
+CP-0017,substitution,单表替换密码,medium,object,"{""keyword"": ""VIOLET""}",THE MISSING RING WAS LAST SEEN NEAR THE STATION IN DUBLIN,RBE HCQQCJA PCJA WVQ GVQR QEEJ JEVP RBE QRVRCKJ CJ LSIGCJ,"以下是一段经过古典密码处理的英文便条。
+采用单表替换密码，密钥词为 VIOLET：将密钥词去重后放在最前，再把未出现的字母按 A–Z 顺序补在后面，得到 26 位密文字母表（与正常字母表按位置一一对应），空格保持不变。
+密文：
+RBE HCQQCJA PCJA WVQ GVQR QEEJ JEVP RBE QRVRCKJ CJ LSIGCJ
+
+解密后，文中提到的物品是什么？ 请只给出该英文物品名称。",RING,RING | Ring | 戒指
+CP-0018,railfence,栅栏密码,medium,object,"{""rails"": 5}",BENTON BOUGHT A RARE MAP IN CORK ON DECEMBER FOURTEEN,BOR  MREBU APIKOEBUTN GARANRNCEOETNH EM O ERFEOT CD N,"情报员截获了一段英文密文。
+采用栅栏密码（Z 字形），栏数为 5，空格作为普通字符参与排布。
+密文：
+BOR  MREBU APIKOEBUTN GARANRNCEOETNH EM O ERFEOT CD N
+
+解密文本中出现的物品名称是什么？ 请只给出该英文物品名称。",MAP,MAP | Map | 地图
+CP-0019,atbash,埃特巴什码,easy,number,{},THE CODE FOR VAULT THREE IS HIDDEN UNDER THE OLD LIBRARY,GSV XLWV ULI EZFOG GSIVV RH SRWWVM FMWVI GSV LOW ORYIZIB,"以下是一段经过古典密码处理的英文便条。
+采用埃特巴什码（Atbash），即 A↔Z、B↔Y、C↔X，依此类推，空格保持不变。
+密文：
+GSV XLWV ULI EZFOG GSIVV RH SRWWVM FMWVI GSV LOW ORYIZIB
+
+解密后，密码箱（保险库）的编号是多少？ 请给出英文数词（也可写阿拉伯数字）。",THREE,THREE | Three | 3
+CP-0020,bacon,培根密码,easy,surname,{},WARDEN WILL GUARD THE RING UNTIL THE DECEMBER SEVEN DEADLINE,BABBA AAAAA BAAAB AAABB AABAA ABBAB / BABBA ABAAA ABABB ABABB / AABBA BABAA AAAAA BAAAB AAABB / BAABB AABBB AABAA / BAAAB ABAAA ABBAB AABBA / BABAA ABBAB BAABB ABAAA ABABB / BAABB AABBB AABAA / AAABB AABAA AAABA AABAA ABBAA AAAAB AABAA BAAAB / BAABA AABAA BABAB AABAA ABBAB / AAABB AABAA AAAAA AAABB ABABB ABAAA ABBAB AABAA,"情报员截获了一段英文密文。
+采用培根密码（Bacon，26 字母版本），每个字母对应 5 个 A/B 符号（A=AAAAA、B=AAAAB、C=AAABA、……按二进制顺序排列），字母之间用空格分隔，单词之间用 / 分隔。
+密文：
+BABBA AAAAA BAAAB AAABB AABAA ABBAB / BABBA ABAAA ABABB ABABB / AABBA BABAA AAAAA BAAAB AAABB / BAABB AABBB AABAA / BAAAB ABAAA ABBAB AABBA / BABAA ABBAB BAABB ABAAA ABABB / BAABB AABBB AABAA / AAABB AABAA AAABA AABAA ABBAA AAAAB AABAA BAAAB / BAABA AABAA BABAB AABAA ABBAB / AAABB AABAA AAAAA AAABB ABABB ABAAA ABBAB AABAA
+
+根据解密内容，负责人的姓氏是？ 请只给出解密文本中的英文姓氏。",WARDEN,WARDEN | Warden | 沃登
+CP-0021,affine,仿射密码,medium,date,"{""a"": 23, ""b"": 1}",THE SHIPMENT LEAVES THE LIBRARY ON JUNE TEN BEFORE THREE IN THE MORNING,WGP ZGDIRPOW UPBQPZ WGP UDYCBCH LO ATOP WPO YPMLCP WGCPP DO WGP RLCODOJ,"情报员截获了一段英文密文。
+采用仿射密码，加密公式为 E(x) = (23x + 1) mod 26，其中 x 为明文字母序号（A=0），空格保持不变。
+密文：
+WGP ZGDIRPOW UPBQPZ WGP UDYCBCH LO ATOP WPO YPMLCP WGCPP DO WGP RLCODOJ
+
+解密后，文中约定的日期是什么？ 请按“月份 日期”的英文写法给出答案（例如 MARCH SEVEN）。",JUNE TEN,JUNE TEN | June Ten | 6月10日 | JUNE 10 | 10 JUNE | 10 June | JUNETEN
+CP-0022,vigenere,维吉尼亚密码,medium,place,"{""keyword"": ""ORBIT""}",THE PENDANT IS STORED IN THE CASTLE BEHIND THE NORTH GATE IN PORTO,HYF XXBUBVM WJ TBHFVE QG HYF KTGKMM USYJVW HYF VHFKI OTHV JV ICIUW,"下面是一段被加密的英文情报。
+采用维吉尼亚密码，密钥为 ORBIT；仅对字母按 A=0 循环移位加密，密钥字母依次循环使用，空格不参与移位。
+密文：
+HYF XXBUBVM WJ TBHFVE QG HYF KTGKMM USYJVW HYF VHFKI OTHV JV ICIUW
+
+解密后，文中提到的地点是哪里？ 请只给出该英文地点名称。",CASTLE,CASTLE | Castle | 城堡
+CP-0023,vigenere,维吉尼亚密码,medium,city,"{""keyword"": ""ORCHID""}",PLEASE SEND THE DIARY TO HARPER IN VIENNA BEFORE APRIL EIGHTEEN,DCGHAH GVPK BKS UKHZB HF JHZSSI KU DLSEPH JHTFTL ISFZN LQJVKGLV,"下面是一段被加密的英文情报。
+采用维吉尼亚密码，密钥为 ORCHID；仅对字母按 A=0 循环移位加密，密钥字母依次循环使用，空格不参与移位。
+密文：
+DCGHAH GVPK BKS UKHZB HF JHZSSI KU DLSEPH JHTFTL ISFZN LQJVKGLV
+
+根据解密后的情报，接头城市是哪里？ 请只给出解密文本中的英文城市名。",VIENNA,VIENNA | Vienna | 维也纳
+CP-0024,atbash,埃特巴什码,easy,city,{},THE MEETING WILL TAKE PLACE AT THE MUSEUM IN CORK AT NINE OCLOCK,GSV NVVGRMT DROO GZPV KOZXV ZG GSV NFHVFN RM XLIP ZG MRMV LXOLXP,"以下是一段经过古典密码处理的英文便条。
+采用埃特巴什码（Atbash），即 A↔Z、B↔Y、C↔X，依此类推，空格保持不变。
+密文：
+GSV NVVGRMT DROO GZPV KOZXV ZG GSV NFHVFN RM XLIP ZG MRMV LXOLXP
+
+解密后，请找出文中出现的城市名。 请只给出解密文本中的英文城市名。",CORK,CORK | Cork | 科克
+CP-0025,caesar,凯撒密码,easy,city,"{""shift"": 3}",PLEASE SEND THE LETTER TO BARNES IN NAIROBI BEFORE MARCH FIVE,SOHDVH VHQG WKH OHWWHU WR EDUQHV LQ QDLUREL EHIRUH PDUFK ILYH,"情报员截获了一段英文密文。
+采用凯撒密码，加密规则为每个字母向后移动 3 位（即 A→D、B→E），空格保持不变。
+密文：
+SOHDVH VHQG WKH OHWWHU WR EDUQHV LQ QDLUREL EHIRUH PDUFK ILYH
+
+解密后，请找出文中出现的城市名。 请只给出解密文本中的英文城市名。",NAIROBI,NAIROBI | Nairobi | 内罗毕
+CP-0026,columnar,列置换密码,medium,date,"{""keyword"": ""HAVEN""}",THE SHIPMENT LEAVES THE CHAPEL ON NOVEMBER NINETEEN BEFORE FIVE IN THE MORNING,HITVHAOVRE RV MN MLS E MNEE  HRTHNATH OENNOIN ISEE CLNBIEFFIENEP EEPNE TBEETOG,"以下是一段经过古典密码处理的英文便条。
+采用列置换密码，密钥词为 HAVEN：将文本（空格作为普通字符）按行写入 5 列的方阵，再按密钥词字母的字母顺序依次从上到下读出各列，按此顺序拼接得到密文。
+密文：
+HITVHAOVRE RV MN MLS E MNEE  HRTHNATH OENNOIN ISEE CLNBIEFFIENEP EEPNE TBEETOG
+
+密文解密后，提到的具体日期（月与日）是哪天？ 请按“月份 日期”的英文写法给出答案（例如 MARCH SEVEN）。",NOVEMBER NINETEEN,NOVEMBER NINETEEN | November Nineteen | 11月19日 | NOVEMBER 19 | 19 NOVEMBER | 19 November | NOVEMBERNINETEEN
+CP-0027,railfence,栅栏密码,medium,number,"{""rails"": 3}",THE CODE FOR VAULT TWELVE IS HIDDEN UNDER THE OLD GARDEN,TC  LWE DUREDRH OEFRVUTTEV SHDE NE H L ADNEDOA LIINDTOGE,"以下是一段经过古典密码处理的英文便条。
+采用栅栏密码（Z 字形），栏数为 3，空格作为普通字符参与排布。
+密文：
+TC  LWE DUREDRH OEFRVUTTEV SHDE NE H L ADNEDOA LIINDTOGE
+
+解密后，密码箱（保险库）的编号是多少？ 请给出英文数词（也可写阿拉伯数字）。",TWELVE,TWELVE | Twelve | 12
+CP-0028,caesar,凯撒密码,easy,surname,"{""shift"": 14}",THE MESSAGE FROM LOWELL WAS DELIVERED BY A COURIER FROM CANBERRA ON OCTOBER SEVEN,HVS ASGGOUS TFCA ZCKSZZ KOG RSZWJSFSR PM O QCIFWSF TFCA QOBPSFFO CB CQHCPSF GSJSB,"下面是一段被加密的英文情报。
+采用凯撒密码，加密规则为每个字母向后移动 14 位（即 A→O、B→P），空格保持不变。
+密文：
+HVS ASGGOUS TFCA ZCKSZZ KOG RSZWJSFSR PM O QCIFWSF TFCA QOBPSFFO CB CQHCPSF GSJSB
+
+解密文本中出现的人物姓氏是哪个？ 请只给出解密文本中的英文姓氏。",LOWELL,LOWELL | Lowell | 洛厄尔
+CP-0029,railfence,栅栏密码,medium,place,"{""rails"": 3}",THE VELVET MAP LEADS TO THE CHAPEL OUTSIDE SYDNEY,TVEAE TCEUDYYH EVTMPLAST H HPLOTIESDEEL  DOEA S N,"以下是一段经过古典密码处理的英文便条。
+采用栅栏密码（Z 字形），栏数为 3，空格作为普通字符参与排布。
+密文：
+TVEAE TCEUDYYH EVTMPLAST H HPLOTIESDEEL  DOEA S N
+
+根据解密内容，目标地点是哪个地方？ 请只给出该英文地点名称。",CHAPEL,CHAPEL | Chapel | 礼拜堂
+CP-0030,vigenere,维吉尼亚密码,medium,city,"{""keyword"": ""NEBULA""}",AGENT HOLMES WILL ARRIVE IN QUITO ON SEPTEMBER FIFTEEN WITH CODE WORD VELVET,NKFHE HBPNYD WVPM UCRVZF CY QHMUI ZN FIQNPMOIS ZTFGIFH HIGL DIOE JSSX GEYZFN,"下面是一段被加密的英文情报。
+采用维吉尼亚密码，密钥为 NEBULA；仅对字母按 A=0 循环移位加密，密钥字母依次循环使用，空格不参与移位。
+密文：
+NKFHE HBPNYD WVPM UCRVZF CY QHMUI ZN FIQNPMOIS ZTFGIFH HIGL DIOE JSSX GEYZFN
+
+根据解密后的情报，接头城市是哪里？ 请只给出解密文本中的英文城市名。",QUITO,QUITO | Quito | 基多
+CP-0031,caesar,凯撒密码,easy,city,"{""shift"": 5}",THE MEETING WILL TAKE PLACE AT THE ORCHARD IN CAIRO AT ELEVEN OCLOCK,YMJ RJJYNSL BNQQ YFPJ UQFHJ FY YMJ TWHMFWI NS HFNWT FY JQJAJS THQTHP,"下面是一段被加密的英文情报。
+采用凯撒密码，加密规则为每个字母向后移动 5 位（即 A→F、B→G），空格保持不变。
+密文：
+YMJ RJJYNSL BNQQ YFPJ UQFHJ FY YMJ TWHMFWI NS HFNWT FY JQJAJS THQTHP
+
+解密后，请找出文中出现的城市名。 请只给出解密文本中的英文城市名。",CAIRO,CAIRO | Cairo | 开罗
+CP-0032,playfair,普莱费尔密码,hard,object,"{""keyword"": ""VELVET""}",THE MISSING MEDAL WAS LAST SEEN NEAR THE CASTLE IN OSLO,VMTINPPNSNITGLEXGZTVRAPAAIIATSVMCIGZATCPHSQAQU,"下面是一段被加密的英文情报。
+采用普莱费尔密码（Playfair），密钥词为 VELVET：用密钥词构造 5×5 方阵（I/J 合并，密钥词去重后按字母序补足其余字母），加密前去掉空格，按双字母规则（同行右移、同列下移、异行异列取对角）加密，相同字母成对时中间及末尾不足时补 X。解密结果为连续字母（无空格）。
+密文：
+VMTINPPNSNITGLEXGZTVRAPAAIIATSVMCIGZATCPHSQAQU
+
+根据解密内容，被提及的物品是？ 请只给出该英文物品名称。",MEDAL,MEDAL | Medal | 奖章
+CP-0033,playfair,普莱费尔密码,hard,place,"{""keyword"": ""ECLIPSE""}",THE CAMERA IS STORED IN THE ORCHARD BEHIND THE NORTH GATE IN HANOI,QMCLDHLODCBVDOQTISPMQMSVQLQHTBSLMCMFQMPGQTQMHSOIPMQHGULY,"以下是一段经过古典密码处理的英文便条。
+采用普莱费尔密码（Playfair），密钥词为 ECLIPSE：用密钥词构造 5×5 方阵（I/J 合并，密钥词去重后按字母序补足其余字母），加密前去掉空格，按双字母规则（同行右移、同列下移、异行异列取对角）加密，相同字母成对时中间及末尾不足时补 X。解密结果为连续字母（无空格）。
+密文：
+QMCLDHLODCBVDOQTISPMQMSVQLQHTBSLMCMFQMPGQTQMHSOIPMQHGULY
+
+解密文本中出现的地点名称是什么？ 请只给出该英文地点名称。",ORCHARD,ORCHARD | Orchard | 果园
+CP-0034,playfair,普莱费尔密码,hard,surname,"{""keyword"": ""CIPHER""}",CARTER WILL GUARD THE GUITAR UNTIL THE AUGUST TEN DEADLINE,IRDOCFIASPMKQFAFYDCNQEQDFOMUPKYDIFONOTSYUHMFIFBMEKPZ,"下面是一段被加密的英文情报。
+采用普莱费尔密码（Playfair），密钥词为 CIPHER：用密钥词构造 5×5 方阵（I/J 合并，密钥词去重后按字母序补足其余字母），加密前去掉空格，按双字母规则（同行右移、同列下移、异行异列取对角）加密，相同字母成对时中间及末尾不足时补 X。解密结果为连续字母（无空格）。
+密文：
+IRDOCFIASPMKQFAFYDCNQEQDFOMUPKYDIFONOTSYUHMFIFBMEKPZ
+
+解密文本中出现的人物姓氏是哪个？ 请只给出解密文本中的英文姓氏。",CARTER,CARTER | Carter | 卡特
+CP-0035,bacon,培根密码,easy,number,{},THE CODE FOR VAULT THIRTY IS HIDDEN UNDER THE OLD GARDEN,BAABB AABBB AABAA / AAABA ABBBA AAABB AABAA / AABAB ABBBA BAAAB / BABAB AAAAA BABAA ABABB BAABB / BAABB AABBB ABAAA BAAAB BAABB BBAAA / ABAAA BAABA / AABBB ABAAA AAABB AAABB AABAA ABBAB / BABAA ABBAB AAABB AABAA BAAAB / BAABB AABBB AABAA / ABBBA ABABB AAABB / AABBA AAAAA BAAAB AAABB AABAA ABBAB,"以下是一段经过古典密码处理的英文便条。
+采用培根密码（Bacon，26 字母版本），每个字母对应 5 个 A/B 符号（A=AAAAA、B=AAAAB、C=AAABA、……按二进制顺序排列），字母之间用空格分隔，单词之间用 / 分隔。
+密文：
+BAABB AABBB AABAA / AAABA ABBBA AAABB AABAA / AABAB ABBBA BAAAB / BABAB AAAAA BABAA ABABB BAABB / BAABB AABBB ABAAA BAAAB BAABB BBAAA / ABAAA BAABA / AABBB ABAAA AAABB AAABB AABAA ABBAB / BABAA ABBAB AAABB AABAA BAAAB / BAABB AABBB AABAA / ABBBA ABABB AAABB / AABBA AAAAA BAAAB AAABB AABAA ABBAB
+
+根据解密内容，保险库的编号是什么？ 请给出英文数词（也可写阿拉伯数字）。",THIRTY,THIRTY | Thirty | 30
+CP-0036,vigenere,维吉尼亚密码,medium,codeword,"{""keyword"": ""LANTERN""}",THE WORD CRIMSON MUST BE USED FOR THE JULY FOURTEEN DROP IN HELSINKI,EHR PSIQ NRVFWFA XUFM FV HDEQ YSI GSE WNPP SZUEMIVA ORBI ME UPLFBRBV,"下面是一段被加密的英文情报。
+采用维吉尼亚密码，密钥为 LANTERN；仅对字母按 A=0 循环移位加密，密钥字母依次循环使用，空格不参与移位。
+密文：
+EHR PSIQ NRVFWFA XUFM FV HDEQ YSI GSE WNPP SZUEMIVA ORBI ME UPLFBRBV
+
+解密后，文中提到的口令词是什么？ 请只给出该英文口令词。",CRIMSON,CRIMSON | Crimson | 绯红
+CP-0037,substitution,单表替换密码,medium,city,"{""keyword"": ""BASKET""}",THE MEETING WILL TAKE PLACE AT THE MUSEUM IN MILAN AT NINE OCLOCK,RDE JEERFLC WFII RBHE NIBSE BR RDE JUQEUJ FL JFIBL BR LFLE MSIMSH,"下面是一段被加密的英文情报。
+采用单表替换密码，密钥词为 BASKET：将密钥词去重后放在最前，再把未出现的字母按 A–Z 顺序补在后面，得到 26 位密文字母表（与正常字母表按位置一一对应），空格保持不变。
+密文：
+RDE JEERFLC WFII RBHE NIBSE BR RDE JUQEUJ FL JFIBL BR LFLE MSIMSH
+
+根据解密后的情报，接头城市是哪里？ 请只给出解密文本中的英文城市名。",MILAN,MILAN | Milan | 米兰
+CP-0038,vigenere,维吉尼亚密码,medium,date,"{""keyword"": ""RAVEN""}",THE INSPECTION AT THE BRIDGE IN NAIROBI BEGINS ON OCTOBER SEVEN,KHZ MAJPZGGZOI EG KHZ FEZDBI VE NVMEFBD FRXIIW BE OXXBSEM WRMEI,"以下是一段经过古典密码处理的英文便条。
+采用维吉尼亚密码，密钥为 RAVEN；仅对字母按 A=0 循环移位加密，密钥字母依次循环使用，空格不参与移位。
+密文：
+KHZ MAJPZGGZOI EG KHZ FEZDBI VE NVMEFBD FRXIIW BE OXXBSEM WRMEI
+
+根据解密内容，行动日期是哪一天？ 请按“月份 日期”的英文写法给出答案（例如 MARCH SEVEN）。",OCTOBER SEVEN,OCTOBER SEVEN | October Seven | 10月7日 | OCTOBER 7 | 7 OCTOBER | 7 October | OCTOBERSEVEN
+CP-0039,affine,仿射密码,medium,number,"{""a"": 15, ""b"": 21}",THE CODE FOR VAULT THIRTY IS HIDDEN UNDER THE OLD STATION,UWD ZXOD SXQ YVJEU UWLQUR LF WLOODI JIODQ UWD XEO FUVULXI,"请解读下面这段英文密文。
+采用仿射密码，加密公式为 E(x) = (15x + 21) mod 26，其中 x 为明文字母序号（A=0），空格保持不变。
+密文：
+UWD ZXOD SXQ YVJEU UWLQUR LF WLOODI JIODQ UWD XEO FUVULXI
+
+解密后，密码箱（保险库）的编号是多少？ 请给出英文数词（也可写阿拉伯数字）。",THIRTY,THIRTY | Thirty | 30
+CP-0040,playfair,普莱费尔密码,hard,number,"{""keyword"": ""NEBULA""}",THE CODE FOR VAULT NINE IS HIDDEN UNDER THE OLD CASTLE,POCIKGUCKTNHLNPLHECQPMKCCBELBABQPOLIBGDCTPNB,"请解读下面这段英文密文。
+采用普莱费尔密码（Playfair），密钥词为 NEBULA：用密钥词构造 5×5 方阵（I/J 合并，密钥词去重后按字母序补足其余字母），加密前去掉空格，按双字母规则（同行右移、同列下移、异行异列取对角）加密，相同字母成对时中间及末尾不足时补 X。解密结果为连续字母（无空格）。
+密文：
+POCIKGUCKTNHLNPLHECQPMKCCBELBABQPOLIBGDCTPNB
+
+解密文本中提到的保险库编号是哪一个数词？ 请给出英文数词（也可写阿拉伯数字）。",NINE,NINE | Nine | 9
+CP-0041,playfair,普莱费尔密码,hard,object,"{""keyword"": ""ORCHID""}",GRANT BOUGHT A RARE DIARY IN QUITO ON MARCH TWO,KOFKSEIPMOQEAKHAFOKAZHKUZFPHIGKECHEYVR,"下面是一段被加密的英文情报。
+采用普莱费尔密码（Playfair），密钥词为 ORCHID：用密钥词构造 5×5 方阵（I/J 合并，密钥词去重后按字母序补足其余字母），加密前去掉空格，按双字母规则（同行右移、同列下移、异行异列取对角）加密，相同字母成对时中间及末尾不足时补 X。解密结果为连续字母（无空格）。
+密文：
+KOFKSEIPMOQEAKHAFOKAZHKUZFPHIGKECHEYVR
+
+根据解密内容，被提及的物品是？ 请只给出该英文物品名称。",DIARY,DIARY | Diary | 日记本
+CP-0042,caesar,凯撒密码,easy,codeword,"{""shift"": 5}",THE PASSWORD FOR THE HARBOR IS VELVET AND MUST BE KEPT SECRET,YMJ UFXXBTWI KTW YMJ MFWGTW NX AJQAJY FSI RZXY GJ PJUY XJHWJY,"请解读下面这段英文密文。
+采用凯撒密码，加密规则为每个字母向后移动 5 位（即 A→F、B→G），空格保持不变。
+密文：
+YMJ UFXXBTWI KTW YMJ MFWGTW NX AJQAJY FSI RZXY GJ PJUY XJHWJY
+
+解密文本中作为口令的单词是什么？ 请只给出该英文口令词。",VELVET,VELVET | Velvet | 天鹅绒
+CP-0043,caesar,凯撒密码,easy,surname,"{""shift"": 11}",GRANT WILL GUARD THE WATCH UNTIL THE AUGUST FOUR DEADLINE,RCLYE HTWW RFLCO ESP HLENS FYETW ESP LFRFDE QZFC OPLOWTYP,"以下是一段经过古典密码处理的英文便条。
+采用凯撒密码，加密规则为每个字母向后移动 11 位（即 A→L、B→M），空格保持不变。
+密文：
+RCLYE HTWW RFLCO ESP HLENS FYETW ESP LFRFDE QZFC OPLOWTYP
+
+解密后，文中提到的人物姓氏是什么？ 请只给出解密文本中的英文姓氏。",GRANT,GRANT | Grant | 格兰特
+CP-0044,affine,仿射密码,medium,city,"{""a"": 7, ""b"": 24}",THE MEETING WILL TAKE PLACE AT THE ORCHARD IN LAGOS AT NINE OCLOCK,BVA EAABCLO WCXX BYQA ZXYMA YB BVA SNMVYNT CL XYOSU YB LCLA SMXSMQ,"请解读下面这段英文密文。
+采用仿射密码，加密公式为 E(x) = (7x + 24) mod 26，其中 x 为明文字母序号（A=0），空格保持不变。
+密文：
+BVA EAABCLO WCXX BYQA ZXYMA YB BVA SNMVYNT CL XYOSU YB LCLA SMXSMQ
+
+根据解密后的情报，接头城市是哪里？ 请只给出解密文本中的英文城市名。",LAGOS,LAGOS | Lagos | 拉各斯
+CP-0045,vigenere,维吉尼亚密码,medium,place,"{""keyword"": ""HARBOR""}",THE LANTERN MAP LEADS TO THE TOWER OUTSIDE KYOTO,AHV MOEAEIO ARW LVBRJ AO KIS KVWVS CLASZES BFOKP,"情报员截获了一段英文密文。
+采用维吉尼亚密码，密钥为 HARBOR；仅对字母按 A=0 循环移位加密，密钥字母依次循环使用，空格不参与移位。
+密文：
+AHV MOEAEIO ARW LVBRJ AO KIS KVWVS CLASZES BFOKP
+
+根据解密内容，目标地点是哪个地方？ 请只给出该英文地点名称。",TOWER,TOWER | Tower | 塔
+CP-0046,playfair,普莱费尔密码,hard,city,"{""keyword"": ""ZEPHYR""}",AGENT DALTON WILL ARRIVE IN ATHENS ON OCTOBER TEN WITH CODE WORD LANTERN,GNAUXRDGVMQUKFGDDTBFUPGORUYPOMQOQBVMAPFZAUVKWZBQAYVQARGDMUZASU,"以下是一段经过古典密码处理的英文便条。
+采用普莱费尔密码（Playfair），密钥词为 ZEPHYR：用密钥词构造 5×5 方阵（I/J 合并，密钥词去重后按字母序补足其余字母），加密前去掉空格，按双字母规则（同行右移、同列下移、异行异列取对角）加密，相同字母成对时中间及末尾不足时补 X。解密结果为连续字母（无空格）。
+密文：
+GNAUXRDGVMQUKFGDDTBFUPGORUYPOMQOQBVMAPFZAUVKWZBQAYVQARGDMUZASU
+
+解密后，请找出文中出现的城市名。 请只给出解密文本中的英文城市名。",ATHENS,ATHENS | Athens | 雅典
+CP-0047,vigenere,维吉尼亚密码,medium,codeword,"{""keyword"": ""MAPLE""}",THE PASSWORD FOR THE WINDMILL IS QUARTZ AND MUST BE KEPT SECRET,FHT AEESLZVP FDC XTE LTRPMXWP US FFEDTO LRP MJDX NE ZPTF STNVQT,"以下是一段经过古典密码处理的英文便条。
+采用维吉尼亚密码，密钥为 MAPLE；仅对字母按 A=0 循环移位加密，密钥字母依次循环使用，空格不参与移位。
+密文：
+FHT AEESLZVP FDC XTE LTRPMXWP US FFEDTO LRP MJDX NE ZPTF STNVQT
+
+解密文本中作为口令的单词是什么？ 请只给出该英文口令词。",QUARTZ,QUARTZ | Quartz | 石英
+CP-0048,railfence,栅栏密码,medium,date,"{""rails"": 5}",THE INSPECTION AT THE CHAPEL IN ZURICH BEGINS ON JANUARY ONE,TETAZE  HPCA HP UBGNJYOEST TCENR IOARN NINH LIIHN NAEIOE CSU,"下面是一段被加密的英文情报。
+采用栅栏密码（Z 字形），栏数为 5，空格作为普通字符参与排布。
+密文：
+TETAZE  HPCA HP UBGNJYOEST TCENR IOARN NINH LIIHN NAEIOE CSU
+
+根据解密内容，行动日期是哪一天？ 请按“月份 日期”的英文写法给出答案（例如 MARCH SEVEN）。",JANUARY ONE,JANUARY ONE | January One | 1月1日 | JANUARY 1 | 1 JANUARY | 1 January | JANUARYONE
+CP-0049,morse,摩斯电码,easy,surname,{},THE MESSAGE FROM WARDEN WAS DELIVERED BY A COURIER FROM QUITO ON OCTOBER THIRTY,- .... . / -- . ... ... .- --. . / ..-. .-. --- -- / .-- .- .-. -.. . -. / .-- .- ... / -.. . .-.. .. ...- . .-. . -.. / -... -.-- / .- / -.-. --- ..- .-. .. . .-. / ..-. .-. --- -- / --.- ..- .. - --- / --- -. / --- -.-. - --- -... . .-. / - .... .. .-. - -.--,"以下是一段经过古典密码处理的英文便条。
+采用摩斯电码，字母之间用空格分隔，单词之间用 / 分隔（. 表示点，- 表示划）。
+密文：
+- .... . / -- . ... ... .- --. . / ..-. .-. --- -- / .-- .- .-. -.. . -. / .-- .- ... / -.. . .-.. .. ...- . .-. . -.. / -... -.-- / .- / -.-. --- ..- .-. .. . .-. / ..-. .-. --- -- / --.- ..- .. - --- / --- -. / --- -.-. - --- -... . .-. / - .... .. .-. - -.--
+
+解密后，文中提到的人物姓氏是什么？ 请只给出解密文本中的英文姓氏。",WARDEN,WARDEN | Warden | 沃登
+CP-0050,affine,仿射密码,medium,city,"{""a"": 17, ""b"": 12}",AGENT BENTON WILL ARRIVE IN GDANSK ON MAY FOUR WITH CODE WORD GARNET,MKCZX DCZXQZ WSRR MPPSFC SZ KLMZGA QZ IME TQOP WSXB UQLC WQPL KMPZCX,"以下是一段经过古典密码处理的英文便条。
+采用仿射密码，加密公式为 E(x) = (17x + 12) mod 26，其中 x 为明文字母序号（A=0），空格保持不变。
+密文：
+MKCZX DCZXQZ WSRR MPPSFC SZ KLMZGA QZ IME TQOP WSXB UQLC WQPL KMPZCX
+
+根据解密后的情报，接头城市是哪里？ 请只给出解密文本中的英文城市名。",GDANSK,GDANSK | Gdansk | 格但斯克
+CP-0051,playfair,普莱费尔密码,hard,city,"{""keyword"": ""PLAYFAIR""}",THE MEETING WILL TAKE PLACE AT THE HARBOR IN MADRID AT THREE OCLOCK,QMGEKUMNEUHVRPFOYHNIAYIKFQQMGKLBRQBRTEFBBRBFSZQMIGGNRYSRSY,"请解读下面这段英文密文。
+采用普莱费尔密码（Playfair），密钥词为 PLAYFAIR：用密钥词构造 5×5 方阵（I/J 合并，密钥词去重后按字母序补足其余字母），加密前去掉空格，按双字母规则（同行右移、同列下移、异行异列取对角）加密，相同字母成对时中间及末尾不足时补 X。解密结果为连续字母（无空格）。
+密文：
+QMGEKUMNEUHVRPFOYHNIAYIKFQQMGKLBRQBRTEFBBRBFSZQMIGGNRYSRSY
+
+解密后，请找出文中出现的城市名。 请只给出解密文本中的英文城市名。",MADRID,MADRID | Madrid | 马德里
+CP-0052,affine,仿射密码,medium,place,"{""a"": 5, ""b"": 16}",THE AMBER MAP LEADS TO THE TOWER OUTSIDE OTTAWA,HZK QYVKX YQN TKQFC HI HZK HIWKX IMHCEFK IHHQWQ,"请解读下面这段英文密文。
+采用仿射密码，加密公式为 E(x) = (5x + 16) mod 26，其中 x 为明文字母序号（A=0），空格保持不变。
+密文：
+HZK QYVKX YQN TKQFC HI HZK HIWKX IMHCEFK IHHQWQ
+
+根据解密内容，目标地点是哪个地方？ 请只给出该英文地点名称。",TOWER,TOWER | Tower | 塔
+CP-0053,atbash,埃特巴什码,easy,surname,{},THE MESSAGE FROM BENTON WAS DELIVERED BY A COURIER FROM QUITO ON JULY TEN,GSV NVHHZTV UILN YVMGLM DZH WVOREVIVW YB Z XLFIRVI UILN JFRGL LM QFOB GVM,"以下是一段经过古典密码处理的英文便条。
+采用埃特巴什码（Atbash），即 A↔Z、B↔Y、C↔X，依此类推，空格保持不变。
+密文：
+GSV NVHHZTV UILN YVMGLM DZH WVOREVIVW YB Z XLFIRVI UILN JFRGL LM QFOB GVM
+
+解密文本中出现的人物姓氏是哪个？ 请只给出解密文本中的英文姓氏。",BENTON,BENTON | Benton | 本顿
+CP-0054,caesar,凯撒密码,easy,date,"{""shift"": 17}",THE INSPECTION AT THE VIADUCT IN HELSINKI BEGINS ON DECEMBER TEN,KYV ZEJGVTKZFE RK KYV MZRULTK ZE YVCJZEBZ SVXZEJ FE UVTVDSVI KVE,"请解读下面这段英文密文。
+采用凯撒密码，加密规则为每个字母向后移动 17 位（即 A→R、B→S），空格保持不变。
+密文：
+KYV ZEJGVTKZFE RK KYV MZRULTK ZE YVCJZEBZ SVXZEJ FE UVTVDSVI KVE
+
+根据解密内容，行动日期是哪一天？ 请按“月份 日期”的英文写法给出答案（例如 MARCH SEVEN）。",DECEMBER TEN,DECEMBER TEN | December Ten | 12月10日 | DECEMBER 10 | 10 DECEMBER | 10 December | DECEMBERTEN
+CP-0055,bacon,培根密码,easy,date,{},THE INSPECTION AT THE LIBRARY IN BRUSSELS BEGINS ON JUNE EIGHTEEN,BAABB AABBB AABAA / ABAAA ABBAB BAABA ABBBB AABAA AAABA BAABB ABAAA ABBBA ABBAB / AAAAA BAABB / BAABB AABBB AABAA / ABABB ABAAA AAAAB BAAAB AAAAA BAAAB BBAAA / ABAAA ABBAB / AAAAB BAAAB BABAA BAABA BAABA AABAA ABABB BAABA / AAAAB AABAA AABBA ABAAA ABBAB BAABA / ABBBA ABBAB / ABAAB BABAA ABBAB AABAA / AABAA ABAAA AABBA AABBB BAABB AABAA AABAA ABBAB,"下面是一段被加密的英文情报。
+采用培根密码（Bacon，26 字母版本），每个字母对应 5 个 A/B 符号（A=AAAAA、B=AAAAB、C=AAABA、……按二进制顺序排列），字母之间用空格分隔，单词之间用 / 分隔。
+密文：
+BAABB AABBB AABAA / ABAAA ABBAB BAABA ABBBB AABAA AAABA BAABB ABAAA ABBBA ABBAB / AAAAA BAABB / BAABB AABBB AABAA / ABABB ABAAA AAAAB BAAAB AAAAA BAAAB BBAAA / ABAAA ABBAB / AAAAB BAAAB BABAA BAABA BAABA AABAA ABABB BAABA / AAAAB AABAA AABBA ABAAA ABBAB BAABA / ABBBA ABBAB / ABAAB BABAA ABBAB AABAA / AABAA ABAAA AABBA AABBB BAABB AABAA AABAA ABBAB
+
+解密后，文中约定的日期是什么？ 请按“月份 日期”的英文写法给出答案（例如 MARCH SEVEN）。",JUNE EIGHTEEN,JUNE EIGHTEEN | June Eighteen | 6月18日 | JUNE 18 | 18 JUNE | 18 June | JUNEEIGHTEEN
+CP-0056,polybius,波利比奥斯方阵,easy,codeword,{},THE PASSWORD FOR THE BRIDGE IS GARNET AND MUST BE KEPT SECRET,44 23 15 / 35 11 43 43 52 34 42 14 / 21 34 42 / 44 23 15 / 12 42 24 14 22 15 / 24 43 / 22 11 42 33 15 44 / 11 33 14 / 32 45 43 44 / 12 15 / 25 15 35 44 / 43 15 13 42 15 44,"请解读下面这段英文密文。
+采用波利比奥斯方阵（Polybius），5×5 方阵按行填入 A–Z（I/J 合并，共 25 个字母：A=11、B=12、C=13、D=14、E=15、F=21、……），每个字母用行列坐标两位数字表示，字母之间用空格分隔，单词之间用 / 分隔。
+密文：
+44 23 15 / 35 11 43 43 52 34 42 14 / 21 34 42 / 44 23 15 / 12 42 24 14 22 15 / 24 43 / 22 11 42 33 15 44 / 11 33 14 / 32 45 43 44 / 12 15 / 25 15 35 44 / 43 15 13 42 15 44
+
+解密后，文中提到的口令词是什么？ 请只给出该英文口令词。",GARNET,GARNET | Garnet | 石榴石
+CP-0057,morse,摩斯电码,easy,place,{},THE AMBER MAP LEADS TO THE BRIDGE OUTSIDE OSLO,- .... . / .- -- -... . .-. / -- .- .--. / .-.. . .- -.. ... / - --- / - .... . / -... .-. .. -.. --. . / --- ..- - ... .. -.. . / --- ... .-.. ---,"以下是一段经过古典密码处理的英文便条。
+采用摩斯电码，字母之间用空格分隔，单词之间用 / 分隔（. 表示点，- 表示划）。
+密文：
+- .... . / .- -- -... . .-. / -- .- .--. / .-.. . .- -.. ... / - --- / - .... . / -... .-. .. -.. --. . / --- ..- - ... .. -.. . / --- ... .-.. ---
+
+解密文本中出现的地点名称是什么？ 请只给出该英文地点名称。",BRIDGE,BRIDGE | Bridge | 桥
+CP-0058,atbash,埃特巴什码,easy,codeword,{},THE PASSWORD FOR THE CASTLE IS VELVET AND MUST BE KEPT SECRET,GSV KZHHDLIW ULI GSV XZHGOV RH EVOEVG ZMW NFHG YV PVKG HVXIVG,"下面是一段被加密的英文情报。
+采用埃特巴什码（Atbash），即 A↔Z、B↔Y、C↔X，依此类推，空格保持不变。
+密文：
+GSV KZHHDLIW ULI GSV XZHGOV RH EVOEVG ZMW NFHG YV PVKG HVXIVG
+
+解密文本中作为口令的单词是什么？ 请只给出该英文口令词。",VELVET,VELVET | Velvet | 天鹅绒
+CP-0059,railfence,栅栏密码,medium,surname,"{""rails"": 3}",THE MESSAGE FROM FOSTER WAS DELIVERED BY A COURIER FROM WARSAW ON NOVEMBER EIGHT,TMAF TWDVD OERWANVEIH ESG RMFSE A EIEE YACUIRFO ASWO OEBREGTESEOORSLRB R MR NM H,"以下是一段经过古典密码处理的英文便条。
+采用栅栏密码（Z 字形），栏数为 3，空格作为普通字符参与排布。
+密文：
+TMAF TWDVD OERWANVEIH ESG RMFSE A EIEE YACUIRFO ASWO OEBREGTESEOORSLRB R MR NM H
+
+解密文本中出现的人物姓氏是哪个？ 请只给出解密文本中的英文姓氏。",FOSTER,FOSTER | Foster | 福斯特
+CP-0060,vigenere,维吉尼亚密码,medium,city,"{""keyword"": ""COPPER""}",THE MEETING WILL TAKE PLACE AT THE CHAPEL IN MILAN AT ELEVEN OCLOCK,VVT BIVVWCV AZNZ IPOV RZPRI RV HWT GYCDTA ME OWAPR RV SATZVP CRASTM,"情报员截获了一段英文密文。
+采用维吉尼亚密码，密钥为 COPPER；仅对字母按 A=0 循环移位加密，密钥字母依次循环使用，空格不参与移位。
+密文：
+VVT BIVVWCV AZNZ IPOV RZPRI RV HWT GYCDTA ME OWAPR RV SATZVP CRASTM
+
+根据解密后的情报，接头城市是哪里？ 请只给出解密文本中的英文城市名。",MILAN,MILAN | Milan | 米兰
+CP-0061,affine,仿射密码,medium,date,"{""a"": 17, ""b"": 25}",THE INSPECTION AT THE ORCHARD IN TUNIS BEGINS ON JANUARY SIX,KOP FMTUPHKFDM ZK KOP DCHOZCY FM KBMFT QPXFMT DM WZMBZCR TFA,"情报员截获了一段英文密文。
+采用仿射密码，加密公式为 E(x) = (17x + 25) mod 26，其中 x 为明文字母序号（A=0），空格保持不变。
+密文：
+KOP FMTUPHKFDM ZK KOP DCHOZCY FM KBMFT QPXFMT DM WZMBZCR TFA
+
+根据解密内容，行动日期是哪一天？ 请按“月份 日期”的英文写法给出答案（例如 MARCH SEVEN）。",JANUARY SIX,JANUARY SIX | January Six | 1月6日 | JANUARY 6 | 6 JANUARY | 6 January | JANUARYSIX
+CP-0062,columnar,列置换密码,medium,date,"{""keyword"": ""WALTZ""}",THE INSPECTION AT THE ORCHARD IN HANOI BEGINS ON MAY TWENTYFIVE,HSIT ANOGOYNVEPO OR IIN TE ENTRDH N TYTNTAEHINE AEIIC HC ABSMWF,"以下是一段经过古典密码处理的英文便条。
+采用列置换密码，密钥词为 WALTZ：将文本（空格作为普通字符）按行写入 5 列的方阵，再按密钥词字母的字母顺序依次从上到下读出各列，按此顺序拼接得到密文。
+密文：
+HSIT ANOGOYNVEPO OR IIN TE ENTRDH N TYTNTAEHINE AEIIC HC ABSMWF
+
+解密后，文中约定的日期是什么？ 请按“月份 日期”的英文写法给出答案（例如 MARCH SEVEN）。",MAY TWENTYFIVE,MAY TWENTYFIVE | May Twentyfive | 5月25日 | MAY 25 | 25 MAY | 25 May | MAYTWENTYFIVE
+CP-0063,bacon,培根密码,easy,codeword,{},THE WORD VELVET MUST BE USED FOR THE APRIL ELEVEN DROP IN MUMBAI,BAABB AABBB AABAA / BABBA ABBBA BAAAB AAABB / BABAB AABAA ABABB BABAB AABAA BAABB / ABBAA BABAA BAABA BAABB / AAAAB AABAA / BABAA BAABA AABAA AAABB / AABAB ABBBA BAAAB / BAABB AABBB AABAA / AAAAA ABBBB BAAAB ABAAA ABABB / AABAA ABABB AABAA BABAB AABAA ABBAB / AAABB BAAAB ABBBA ABBBB / ABAAA ABBAB / ABBAA BABAA ABBAA AAAAB AAAAA ABAAA,"请解读下面这段英文密文。
+采用培根密码（Bacon，26 字母版本），每个字母对应 5 个 A/B 符号（A=AAAAA、B=AAAAB、C=AAABA、……按二进制顺序排列），字母之间用空格分隔，单词之间用 / 分隔。
+密文：
+BAABB AABBB AABAA / BABBA ABBBA BAAAB AAABB / BABAB AABAA ABABB BABAB AABAA BAABB / ABBAA BABAA BAABA BAABB / AAAAB AABAA / BABAA BAABA AABAA AAABB / AABAB ABBBA BAAAB / BAABB AABBB AABAA / AAAAA ABBBB BAAAB ABAAA ABABB / AABAA ABABB AABAA BABAB AABAA ABBAB / AAABB BAAAB ABBBA ABBBB / ABAAA ABBAB / ABBAA BABAA ABBAA AAAAB AAAAA ABAAA
+
+根据解密内容，接头暗号是哪个词？ 请只给出该英文口令词。",VELVET,VELVET | Velvet | 天鹅绒
+CP-0064,bacon,培根密码,easy,city,{},AGENT ASHTON WILL ARRIVE IN SYDNEY ON NOVEMBER EIGHT WITH CODE WORD COBALT,AAAAA AABBA AABAA ABBAB BAABB / AAAAA BAABA AABBB BAABB ABBBA ABBAB / BABBA ABAAA ABABB ABABB / AAAAA BAAAB BAAAB ABAAA BABAB AABAA / ABAAA ABBAB / BAABA BBAAA AAABB ABBAB AABAA BBAAA / ABBBA ABBAB / ABBAB ABBBA BABAB AABAA ABBAA AAAAB AABAA BAAAB / AABAA ABAAA AABBA AABBB BAABB / BABBA ABAAA BAABB AABBB / AAABA ABBBA AAABB AABAA / BABBA ABBBA BAAAB AAABB / AAABA ABBBA AAAAB AAAAA ABABB BAABB,"请解读下面这段英文密文。
+采用培根密码（Bacon，26 字母版本），每个字母对应 5 个 A/B 符号（A=AAAAA、B=AAAAB、C=AAABA、……按二进制顺序排列），字母之间用空格分隔，单词之间用 / 分隔。
+密文：
+AAAAA AABBA AABAA ABBAB BAABB / AAAAA BAABA AABBB BAABB ABBBA ABBAB / BABBA ABAAA ABABB ABABB / AAAAA BAAAB BAAAB ABAAA BABAB AABAA / ABAAA ABBAB / BAABA BBAAA AAABB ABBAB AABAA BBAAA / ABBBA ABBAB / ABBAB ABBBA BABAB AABAA ABBAA AAAAB AABAA BAAAB / AABAA ABAAA AABBA AABBB BAABB / BABBA ABAAA BAABB AABBB / AAABA ABBBA AAABB AABAA / BABBA ABBBA BAAAB AAABB / AAABA ABBBA AAAAB AAAAA ABABB BAABB
+
+解密后，请找出文中出现的城市名。 请只给出解密文本中的英文城市名。",SYDNEY,SYDNEY | Sydney | 悉尼
+CP-0065,bacon,培根密码,easy,number,{},VAULT SEVEN IN NAIROBI OPENS WITH THE WORD FALCON,BABAB AAAAA BABAA ABABB BAABB / BAABA AABAA BABAB AABAA ABBAB / ABAAA ABBAB / ABBAB AAAAA ABAAA BAAAB ABBBA AAAAB ABAAA / ABBBA ABBBB AABAA ABBAB BAABA / BABBA ABAAA BAABB AABBB / BAABB AABBB AABAA / BABBA ABBBA BAAAB AAABB / AABAB AAAAA ABABB AAABA ABBBA ABBAB,"情报员截获了一段英文密文。
+采用培根密码（Bacon，26 字母版本），每个字母对应 5 个 A/B 符号（A=AAAAA、B=AAAAB、C=AAABA、……按二进制顺序排列），字母之间用空格分隔，单词之间用 / 分隔。
+密文：
+BABAB AAAAA BABAA ABABB BAABB / BAABA AABAA BABAB AABAA ABBAB / ABAAA ABBAB / ABBAB AAAAA ABAAA BAAAB ABBBA AAAAB ABAAA / ABBBA ABBBB AABAA ABBAB BAABA / BABBA ABAAA BAABB AABBB / BAABB AABBB AABAA / BABBA ABBBA BAAAB AAABB / AABAB AAAAA ABABB AAABA ABBBA ABBAB
+
+解密文本中提到的保险库编号是哪一个数词？ 请给出英文数词（也可写阿拉伯数字）。",SEVEN,SEVEN | Seven | 7
+CP-0066,vigenere,维吉尼亚密码,medium,codeword,"{""keyword"": ""LANTERN""}",THE WORD ECLIPSE MUST BE USED FOR THE JUNE ONE DROP IN OTTAWA,EHR PSIQ PCYBTJR XUFM FV HDEQ YSI GSE WNRV BYE QKSG VY OGMENN,"以下是一段经过古典密码处理的英文便条。
+采用维吉尼亚密码，密钥为 LANTERN；仅对字母按 A=0 循环移位加密，密钥字母依次循环使用，空格不参与移位。
+密文：
+EHR PSIQ PCYBTJR XUFM FV HDEQ YSI GSE WNRV BYE QKSG VY OGMENN
+
+解密后，文中提到的口令词是什么？ 请只给出该英文口令词。",ECLIPSE,ECLIPSE | Eclipse | 日食
+CP-0067,caesar,凯撒密码,easy,date,"{""shift"": 14}",THE SHIPMENT LEAVES THE ORCHARD ON JUNE FOURTEEN BEFORE FIVE IN THE MORNING,HVS GVWDASBH ZSOJSG HVS CFQVOFR CB XIBS TCIFHSSB PSTCFS TWJS WB HVS ACFBWBU,"请解读下面这段英文密文。
+采用凯撒密码，加密规则为每个字母向后移动 14 位（即 A→O、B→P），空格保持不变。
+密文：
+HVS GVWDASBH ZSOJSG HVS CFQVOFR CB XIBS TCIFHSSB PSTCFS TWJS WB HVS ACFBWBU
+
+解密后，文中约定的日期是什么？ 请按“月份 日期”的英文写法给出答案（例如 MARCH SEVEN）。",JUNE FOURTEEN,JUNE FOURTEEN | June Fourteen | 6月14日 | JUNE 14 | 14 JUNE | 14 June | JUNEFOURTEEN
+CP-0068,bacon,培根密码,easy,city,{},THE MEETING WILL TAKE PLACE AT THE MARKET IN DENVER AT SEVEN OCLOCK,BAABB AABBB AABAA / ABBAA AABAA AABAA BAABB ABAAA ABBAB AABBA / BABBA ABAAA ABABB ABABB / BAABB AAAAA ABABA AABAA / ABBBB ABABB AAAAA AAABA AABAA / AAAAA BAABB / BAABB AABBB AABAA / ABBAA AAAAA BAAAB ABABA AABAA BAABB / ABAAA ABBAB / AAABB AABAA ABBAB BABAB AABAA BAAAB / AAAAA BAABB / BAABA AABAA BABAB AABAA ABBAB / ABBBA AAABA ABABB ABBBA AAABA ABABA,"以下是一段经过古典密码处理的英文便条。
+采用培根密码（Bacon，26 字母版本），每个字母对应 5 个 A/B 符号（A=AAAAA、B=AAAAB、C=AAABA、……按二进制顺序排列），字母之间用空格分隔，单词之间用 / 分隔。
+密文：
+BAABB AABBB AABAA / ABBAA AABAA AABAA BAABB ABAAA ABBAB AABBA / BABBA ABAAA ABABB ABABB / BAABB AAAAA ABABA AABAA / ABBBB ABABB AAAAA AAABA AABAA / AAAAA BAABB / BAABB AABBB AABAA / ABBAA AAAAA BAAAB ABABA AABAA BAABB / ABAAA ABBAB / AAABB AABAA ABBAB BABAB AABAA BAAAB / AAAAA BAABB / BAABA AABAA BABAB AABAA ABBAB / ABBBA AAABA ABABB ABBBA AAABA ABABA
+
+解密后，请找出文中出现的城市名。 请只给出解密文本中的英文城市名。",DENVER,DENVER | Denver | 丹佛
+CP-0069,polybius,波利比奥斯方阵,easy,date,{},THE INSPECTION AT THE MARKET IN LAGOS BEGINS ON OCTOBER TWO,44 23 15 / 24 33 43 35 15 13 44 24 34 33 / 11 44 / 44 23 15 / 32 11 42 25 15 44 / 24 33 / 31 11 22 34 43 / 12 15 22 24 33 43 / 34 33 / 34 13 44 34 12 15 42 / 44 52 34,"请解读下面这段英文密文。
+采用波利比奥斯方阵（Polybius），5×5 方阵按行填入 A–Z（I/J 合并，共 25 个字母：A=11、B=12、C=13、D=14、E=15、F=21、……），每个字母用行列坐标两位数字表示，字母之间用空格分隔，单词之间用 / 分隔。
+密文：
+44 23 15 / 24 33 43 35 15 13 44 24 34 33 / 11 44 / 44 23 15 / 32 11 42 25 15 44 / 24 33 / 31 11 22 34 43 / 12 15 22 24 33 43 / 34 33 / 34 13 44 34 12 15 42 / 44 52 34
+
+解密后，文中约定的日期是什么？ 请按“月份 日期”的英文写法给出答案（例如 MARCH SEVEN）。",OCTOBER TWO,OCTOBER TWO | October Two | 10月2日 | OCTOBER 2 | 2 OCTOBER | 2 October | OCTOBERTWO
+CP-0070,caesar,凯撒密码,easy,codeword,"{""shift"": 21}",THE WORD LANTERN MUST BE USED FOR THE APRIL FIFTEEN DROP IN WARSAW,OCZ RJMY GVIOZMI HPNO WZ PNZY AJM OCZ VKMDG ADAOZZI YMJK DI RVMNVR,"情报员截获了一段英文密文。
+采用凯撒密码，加密规则为每个字母向后移动 21 位（即 A→V、B→W），空格保持不变。
+密文：
+OCZ RJMY GVIOZMI HPNO WZ PNZY AJM OCZ VKMDG ADAOZZI YMJK DI RVMNVR
+
+解密后，文中提到的口令词是什么？ 请只给出该英文口令词。",LANTERN,LANTERN | Lantern | 灯笼
+CP-0071,columnar,列置换密码,medium,surname,"{""keyword"": ""GLAZE""}",THE MESSAGE FROM HARPER WAS DELIVERED BY A COURIER FROM ATHENS ON AUGUST TWO,ESFHR V  IRT U MGORWERYORMENUWTEEMPALE U  N SOHS  ESIDARFASAT ARA DEBCEOHOGT,"情报员截获了一段英文密文。
+采用列置换密码，密钥词为 GLAZE：将文本（空格作为普通字符）按行写入 5 列的方阵，再按密钥词字母的字母顺序依次从上到下读出各列，按此顺序拼接得到密文。
+密文：
+ESFHR V  IRT U MGORWERYORMENUWTEEMPALE U  N SOHS  ESIDARFASAT ARA DEBCEOHOGT
+
+解密后，文中提到的人物姓氏是什么？ 请只给出解密文本中的英文姓氏。",HARPER,HARPER | Harper | 哈珀
+CP-0072,caesar,凯撒密码,easy,city,"{""shift"": 5}",AGENT REED WILL ARRIVE IN DENVER ON MARCH THREE WITH CODE WORD QUARTZ,FLJSY WJJI BNQQ FWWNAJ NS IJSAJW TS RFWHM YMWJJ BNYM HTIJ BTWI VZFWYE,"情报员截获了一段英文密文。
+采用凯撒密码，加密规则为每个字母向后移动 5 位（即 A→F、B→G），空格保持不变。
+密文：
+FLJSY WJJI BNQQ FWWNAJ NS IJSAJW TS RFWHM YMWJJ BNYM HTIJ BTWI VZFWYE
+
+解密后，请找出文中出现的城市名。 请只给出解密文本中的英文城市名。",DENVER,DENVER | Denver | 丹佛
+CP-0073,morse,摩斯电码,easy,number,{},VAULT THIRTY IN ATHENS OPENS WITH THE WORD LANTERN,...- .- ..- .-.. - / - .... .. .-. - -.-- / .. -. / .- - .... . -. ... / --- .--. . -. ... / .-- .. - .... / - .... . / .-- --- .-. -.. / .-.. .- -. - . .-. -.,"请解读下面这段英文密文。
+采用摩斯电码，字母之间用空格分隔，单词之间用 / 分隔（. 表示点，- 表示划）。
+密文：
+...- .- ..- .-.. - / - .... .. .-. - -.-- / .. -. / .- - .... . -. ... / --- .--. . -. ... / .-- .. - .... / - .... . / .-- --- .-. -.. / .-.. .- -. - . .-. -.
+
+解密文本中提到的保险库编号是哪一个数词？ 请给出英文数词（也可写阿拉伯数字）。",THIRTY,THIRTY | Thirty | 30
+CP-0074,caesar,凯撒密码,easy,place,"{""shift"": 14}",THE VELVET MAP LEADS TO THE MUSEUM OUTSIDE MUMBAI,HVS JSZJSH AOD ZSORG HC HVS AIGSIA CIHGWRS AIAPOW,"请解读下面这段英文密文。
+采用凯撒密码，加密规则为每个字母向后移动 14 位（即 A→O、B→P），空格保持不变。
+密文：
+HVS JSZJSH AOD ZSORG HC HVS AIGSIA CIHGWRS AIAPOW
+
+根据解密内容，目标地点是哪个地方？ 请只给出该英文地点名称。",MUSEUM,MUSEUM | Museum | 博物馆
+CP-0075,caesar,凯撒密码,easy,codeword,"{""shift"": 17}",THE WORD ECLIPSE MUST BE USED FOR THE FEBRUARY FOUR DROP IN SEOUL,KYV NFIU VTCZGJV DLJK SV LJVU WFI KYV WVSILRIP WFLI UIFG ZE JVFLC,"请解读下面这段英文密文。
+采用凯撒密码，加密规则为每个字母向后移动 17 位（即 A→R、B→S），空格保持不变。
+密文：
+KYV NFIU VTCZGJV DLJK SV LJVU WFI KYV WVSILRIP WFLI UIFG ZE JVFLC
+
+解密后，文中提到的口令词是什么？ 请只给出该英文口令词。",ECLIPSE,ECLIPSE | Eclipse | 日食
+CP-0076,playfair,普莱费尔密码,hard,surname,"{""keyword"": ""PLAYFAIR""}",THE MESSAGE FROM GRANT WAS DELIVERED BY A COURIER FROM BERLIN ON MARCH SEVEN,QMGEKNQYHGLDTGOGPQQZYQIMPRUGIGICFYRSVIENDLGVHDGIPROQTELBBKNKUGSU,"请解读下面这段英文密文。
+采用普莱费尔密码（Playfair），密钥词为 PLAYFAIR：用密钥词构造 5×5 方阵（I/J 合并，密钥词去重后按字母序补足其余字母），加密前去掉空格，按双字母规则（同行右移、同列下移、异行异列取对角）加密，相同字母成对时中间及末尾不足时补 X。解密结果为连续字母（无空格）。
+密文：
+QMGEKNQYHGLDTGOGPQQZYQIMPRUGIGICFYRSVIENDLGVHDGIPROQTELBBKNKUGSU
+
+根据解密内容，负责人的姓氏是？ 请只给出解密文本中的英文姓氏。",GRANT,GRANT | Grant | 格兰特
+CP-0077,morse,摩斯电码,easy,object,{},THE MISSING LETTER WAS LAST SEEN NEAR THE CASTLE IN QUITO,- .... . / -- .. ... ... .. -. --. / .-.. . - - . .-. / .-- .- ... / .-.. .- ... - / ... . . -. / -. . .- .-. / - .... . / -.-. .- ... - .-.. . / .. -. / --.- ..- .. - ---,"请解读下面这段英文密文。
+采用摩斯电码，字母之间用空格分隔，单词之间用 / 分隔（. 表示点，- 表示划）。
+密文：
+- .... . / -- .. ... ... .. -. --. / .-.. . - - . .-. / .-- .- ... / .-.. .- ... - / ... . . -. / -. . .- .-. / - .... . / -.-. .- ... - .-.. . / .. -. / --.- ..- .. - ---
+
+解密后，文中提到的物品是什么？ 请只给出该英文物品名称。",LETTER,LETTER | Letter | 信件
+CP-0078,bacon,培根密码,easy,object,{},REED BOUGHT A RARE DIARY IN OSLO ON JULY FOUR,BAAAB AABAA AABAA AAABB / AAAAB ABBBA BABAA AABBA AABBB BAABB / AAAAA / BAAAB AAAAA BAAAB AABAA / AAABB ABAAA AAAAA BAAAB BBAAA / ABAAA ABBAB / ABBBA BAABA ABABB ABBBA / ABBBA ABBAB / ABAAB BABAA ABABB BBAAA / AABAB ABBBA BABAA BAAAB,"以下是一段经过古典密码处理的英文便条。
+采用培根密码（Bacon，26 字母版本），每个字母对应 5 个 A/B 符号（A=AAAAA、B=AAAAB、C=AAABA、……按二进制顺序排列），字母之间用空格分隔，单词之间用 / 分隔。
+密文：
+BAAAB AABAA AABAA AAABB / AAAAB ABBBA BABAA AABBA AABBB BAABB / AAAAA / BAAAB AAAAA BAAAB AABAA / AAABB ABAAA AAAAA BAAAB BBAAA / ABAAA ABBAB / ABBBA BAABA ABABB ABBBA / ABBBA ABBAB / ABAAB BABAA ABABB BBAAA / AABAB ABBBA BABAA BAAAB
+
+解密后，文中提到的物品是什么？ 请只给出该英文物品名称。",DIARY,DIARY | Diary | 日记本
+CP-0079,vigenere,维吉尼亚密码,medium,object,"{""keyword"": ""WILLOW""}",THE MISSING VIOLIN WAS LAST SEEN NEAR THE ORCHARD IN BERLIN,PPP XWOOQYR JEKTTY KWO TLDH OAMY YSWN BSP CNYPLCR EJ JPCZEJ,"下面是一段被加密的英文情报。
+采用维吉尼亚密码，密钥为 WILLOW；仅对字母按 A=0 循环移位加密，密钥字母依次循环使用，空格不参与移位。
+密文：
+PPP XWOOQYR JEKTTY KWO TLDH OAMY YSWN BSP CNYPLCR EJ JPCZEJ
+
+解密文本中出现的物品名称是什么？ 请只给出该英文物品名称。",VIOLIN,VIOLIN | Violin | 小提琴
+CP-0080,affine,仿射密码,medium,place,"{""a"": 21, ""b"": 2}",THE DIARY IS STORED IN THE STATION BEHIND THE NORTH GATE IN WARSAW,LTI NOCVM OQ QLKVIN OP LTI QLCLOKP XITOPN LTI PKVLT YCLI OP WCVQCW,"以下是一段经过古典密码处理的英文便条。
+采用仿射密码，加密公式为 E(x) = (21x + 2) mod 26，其中 x 为明文字母序号（A=0），空格保持不变。
+密文：
+LTI NOCVM OQ QLKVIN OP LTI QLCLOKP XITOPN LTI PKVLT YCLI OP WCVQCW
+
+解密后，文中提到的地点是哪里？ 请只给出该英文地点名称。",STATION,STATION | Station | 车站
+CP-0081,polybius,波利比奥斯方阵,easy,number,{},VAULT FORTY IN MADRID OPENS WITH THE WORD ECLIPSE,51 11 45 31 44 / 21 34 42 44 54 / 24 33 / 32 11 14 42 24 14 / 34 35 15 33 43 / 52 24 44 23 / 44 23 15 / 52 34 42 14 / 15 13 31 24 35 43 15,"以下是一段经过古典密码处理的英文便条。
+采用波利比奥斯方阵（Polybius），5×5 方阵按行填入 A–Z（I/J 合并，共 25 个字母：A=11、B=12、C=13、D=14、E=15、F=21、……），每个字母用行列坐标两位数字表示，字母之间用空格分隔，单词之间用 / 分隔。
+密文：
+51 11 45 31 44 / 21 34 42 44 54 / 24 33 / 32 11 14 42 24 14 / 34 35 15 33 43 / 52 24 44 23 / 44 23 15 / 52 34 42 14 / 15 13 31 24 35 43 15
+
+解密文本中提到的保险库编号是哪一个数词？ 请给出英文数词（也可写阿拉伯数字）。",FORTY,FORTY | Forty | 40
+CP-0082,playfair,普莱费尔密码,hard,number,"{""keyword"": ""CRIMSON""}",VAULT THIRTY IN PORTO OPENS WITH THE WORD QUARTZ,XOLPQYYTMIYMRALNMPAVNLFORZMQTYKFVNSNTLNIUY,"下面是一段被加密的英文情报。
+采用普莱费尔密码（Playfair），密钥词为 CRIMSON：用密钥词构造 5×5 方阵（I/J 合并，密钥词去重后按字母序补足其余字母），加密前去掉空格，按双字母规则（同行右移、同列下移、异行异列取对角）加密，相同字母成对时中间及末尾不足时补 X。解密结果为连续字母（无空格）。
+密文：
+XOLPQYYTMIYMRALNMPAVNLFORZMQTYKFVNSNTLNIUY
+
+解密后，密码箱（保险库）的编号是多少？ 请给出英文数词（也可写阿拉伯数字）。",THIRTY,THIRTY | Thirty | 30
+CP-0083,railfence,栅栏密码,medium,codeword,"{""rails"": 5}",THE PASSWORD FOR THE MUSEUM IS NEBULA AND MUST BE KEPT SECRET,TW EEDEEHSORTSUNBN B SCESROHUM UAM K R ADFEM SL UTETEP  IASPT,"下面是一段被加密的英文情报。
+采用栅栏密码（Z 字形），栏数为 5，空格作为普通字符参与排布。
+密文：
+TW EEDEEHSORTSUNBN B SCESROHUM UAM K R ADFEM SL UTETEP  IASPT
+
+解密文本中作为口令的单词是什么？ 请只给出该英文口令词。",NEBULA,NEBULA | Nebula | 星云
+CP-0084,playfair,普莱费尔密码,hard,codeword,"{""keyword"": ""CRIMSON""}",THE WORD NEBULA MUST BE USED FOR THE SEPTEMBER EIGHT DROP IN RIGA,YTFVNCOAHOLPBIZDYHKLCKNKNCYTKCFLLHBHFCGCHKUBCNQRFNAQGI,"情报员截获了一段英文密文。
+采用普莱费尔密码（Playfair），密钥词为 CRIMSON：用密钥词构造 5×5 方阵（I/J 合并，密钥词去重后按字母序补足其余字母），加密前去掉空格，按双字母规则（同行右移、同列下移、异行异列取对角）加密，相同字母成对时中间及末尾不足时补 X。解密结果为连续字母（无空格）。
+密文：
+YTFVNCOAHOLPBIZDYHKLCKNKNCYTKCFLLHBHFCGCHKUBCNQRFNAQGI
+
+解密文本中作为口令的单词是什么？ 请只给出该英文口令词。",NEBULA,NEBULA | Nebula | 星云
+CP-0085,morse,摩斯电码,easy,date,{},THE INSPECTION AT THE WINDMILL IN DENVER BEGINS ON FEBRUARY THREE,- .... . / .. -. ... .--. . -.-. - .. --- -. / .- - / - .... . / .-- .. -. -.. -- .. .-.. .-.. / .. -. / -.. . -. ...- . .-. / -... . --. .. -. ... / --- -. / ..-. . -... .-. ..- .- .-. -.-- / - .... .-. . .,"以下是一段经过古典密码处理的英文便条。
+采用摩斯电码，字母之间用空格分隔，单词之间用 / 分隔（. 表示点，- 表示划）。
+密文：
+- .... . / .. -. ... .--. . -.-. - .. --- -. / .- - / - .... . / .-- .. -. -.. -- .. .-.. .-.. / .. -. / -.. . -. ...- . .-. / -... . --. .. -. ... / --- -. / ..-. . -... .-. ..- .- .-. -.-- / - .... .-. . .
+
+解密后，文中约定的日期是什么？ 请按“月份 日期”的英文写法给出答案（例如 MARCH SEVEN）。",FEBRUARY THREE,FEBRUARY THREE | February Three | 2月3日 | FEBRUARY 3 | 3 FEBRUARY | 3 February | FEBRUARYTHREE
+CP-0086,affine,仿射密码,medium,surname,"{""a"": 5, ""b"": 23}",THE MESSAGE FROM WARDEN WAS DELIVERED BY A COURIER FROM LIMA ON JUNE TWENTY,OGR FRJJXBR WEPF DXEMRK DXJ MRALYRERM CN X HPTELRE WEPF ALFX PK QTKR ODRKON,"请解读下面这段英文密文。
+采用仿射密码，加密公式为 E(x) = (5x + 23) mod 26，其中 x 为明文字母序号（A=0），空格保持不变。
+密文：
+OGR FRJJXBR WEPF DXEMRK DXJ MRALYRERM CN X HPTELRE WEPF ALFX PK QTKR ODRKON
+
+解密文本中出现的人物姓氏是哪个？ 请只给出解密文本中的英文姓氏。",WARDEN,WARDEN | Warden | 沃登
+CP-0087,atbash,埃特巴什码,easy,place,{},THE GUITAR IS STORED IN THE HARBOR BEHIND THE NORTH GATE IN LAGOS,GSV TFRGZI RH HGLIVW RM GSV SZIYLI YVSRMW GSV MLIGS TZGV RM OZTLH,"请解读下面这段英文密文。
+采用埃特巴什码（Atbash），即 A↔Z、B↔Y、C↔X，依此类推，空格保持不变。
+密文：
+GSV TFRGZI RH HGLIVW RM GSV SZIYLI YVSRMW GSV MLIGS TZGV RM OZTLH
+
+解密后，文中提到的地点是哪里？ 请只给出该英文地点名称。",HARBOR,HARBOR | Harbor | 港口
+CP-0088,substitution,单表替换密码,medium,number,"{""keyword"": ""FOREST""}",VAULT TWENTY IN VIENNA OPENS WITH THE WORD FALCON,VFUHQ QWSJQY CJ VCSJJF KLSJP WCQB QBS WKNE TFHRKJ,"以下是一段经过古典密码处理的英文便条。
+采用单表替换密码，密钥词为 FOREST：将密钥词去重后放在最前，再把未出现的字母按 A–Z 顺序补在后面，得到 26 位密文字母表（与正常字母表按位置一一对应），空格保持不变。
+密文：
+VFUHQ QWSJQY CJ VCSJJF KLSJP WCQB QBS WKNE TFHRKJ
+
+解密文本中提到的保险库编号是哪一个数词？ 请给出英文数词（也可写阿拉伯数字）。",TWENTY,TWENTY | Twenty | 20
+CP-0089,columnar,列置换密码,medium,number,"{""keyword"": ""QUIET""}",THE CODE FOR VAULT THREE IS HIDDEN UNDER THE OLD ABBEY,  V EHNEE YEE TE EDHDETOOUHIDU OBCFAT I R AHDRLRSDNTLB,"情报员截获了一段英文密文。
+采用列置换密码，密钥词为 QUIET：将文本（空格作为普通字符）按行写入 5 列的方阵，再按密钥词字母的字母顺序依次从上到下读出各列，按此顺序拼接得到密文。
+密文：
+  V EHNEE YEE TE EDHDETOOUHIDU OBCFAT I R AHDRLRSDNTLB
+
+根据解密内容，保险库的编号是什么？ 请给出英文数词（也可写阿拉伯数字）。",THREE,THREE | Three | 3
+CP-0090,columnar,列置换密码,medium,object,"{""keyword"": ""BRISK""}",THE MISSING DIARY WAS LAST SEEN NEAR THE LIGHTHOUSE IN ZURICH,TIGRSTNR TEZHESD LSNTIOIRMNAASEAEHS CHS Y    LH U IIWAEEHGUNI,"请解读下面这段英文密文。
+采用列置换密码，密钥词为 BRISK：将文本（空格作为普通字符）按行写入 5 列的方阵，再按密钥词字母的字母顺序依次从上到下读出各列，按此顺序拼接得到密文。
+密文：
+TIGRSTNR TEZHESD LSNTIOIRMNAASEAEHS CHS Y    LH U IIWAEEHGUNI
+
+解密后，文中提到的物品是什么？ 请只给出该英文物品名称。",DIARY,DIARY | Diary | 日记本
+CP-0091,substitution,单表替换密码,medium,date,"{""keyword"": ""NEBULA""}",THE INSPECTION AT THE HARBOR IN OSLO BEGINS ON SEPTEMBER SEVEN,SDL FKROLBSFMK NS SDL DNQEMQ FK MRIM ELCFKR MK RLOSLJELQ RLVLK,"请解读下面这段英文密文。
+采用单表替换密码，密钥词为 NEBULA：将密钥词去重后放在最前，再把未出现的字母按 A–Z 顺序补在后面，得到 26 位密文字母表（与正常字母表按位置一一对应），空格保持不变。
+密文：
+SDL FKROLBSFMK NS SDL DNQEMQ FK MRIM ELCFKR MK RLOSLJELQ RLVLK
+
+解密后，文中约定的日期是什么？ 请按“月份 日期”的英文写法给出答案（例如 MARCH SEVEN）。",SEPTEMBER SEVEN,SEPTEMBER SEVEN | September Seven | 9月7日 | SEPTEMBER 7 | 7 SEPTEMBER | 7 September | SEPTEMBERSEVEN
+CP-0092,substitution,单表替换密码,medium,surname,"{""keyword"": ""NEBULA""}",THE MESSAGE FROM HARPER WAS DELIVERED BY A COURIER FROM SEOUL ON JUNE TWENTY,SDL JLRRNCL AQMJ DNQOLQ WNR ULIFVLQLU EY N BMTQFLQ AQMJ RLMTI MK GTKL SWLKSY,"下面是一段被加密的英文情报。
+采用单表替换密码，密钥词为 NEBULA：将密钥词去重后放在最前，再把未出现的字母按 A–Z 顺序补在后面，得到 26 位密文字母表（与正常字母表按位置一一对应），空格保持不变。
+密文：
+SDL JLRRNCL AQMJ DNQOLQ WNR ULIFVLQLU EY N BMTQFLQ AQMJ RLMTI MK GTKL SWLKSY
+
+解密后，文中提到的人物姓氏是什么？ 请只给出解密文本中的英文姓氏。",HARPER,HARPER | Harper | 哈珀
+CP-0093,morse,摩斯电码,easy,codeword,{},THE WORD ZEPHYR MUST BE USED FOR THE MARCH EIGHT DROP IN MUMBAI,- .... . / .-- --- .-. -.. / --.. . .--. .... -.-- .-. / -- ..- ... - / -... . / ..- ... . -.. / ..-. --- .-. / - .... . / -- .- .-. -.-. .... / . .. --. .... - / -.. .-. --- .--. / .. -. / -- ..- -- -... .- ..,"下面是一段被加密的英文情报。
+采用摩斯电码，字母之间用空格分隔，单词之间用 / 分隔（. 表示点，- 表示划）。
+密文：
+- .... . / .-- --- .-. -.. / --.. . .--. .... -.-- .-. / -- ..- ... - / -... . / ..- ... . -.. / ..-. --- .-. / - .... . / -- .- .-. -.-. .... / . .. --. .... - / -.. .-. --- .--. / .. -. / -- ..- -- -... .- ..
+
+根据解密内容，接头暗号是哪个词？ 请只给出该英文口令词。",ZEPHYR,ZEPHYR | Zephyr | 和风
+CP-0094,columnar,列置换密码,medium,number,"{""keyword"": ""TULIP""}",VAULT NINE IN GDANSK OPENS WITH THE WORD CRIMSON,LN SEIHRIUINNPWTORNTEGKNTEDMV  D SH  SANIAO  WCO,"请解读下面这段英文密文。
+采用列置换密码，密钥词为 TULIP：将文本（空格作为普通字符）按行写入 5 列的方阵，再按密钥词字母的字母顺序依次从上到下读出各列，按此顺序拼接得到密文。
+密文：
+LN SEIHRIUINNPWTORNTEGKNTEDMV  D SH  SANIAO  WCO
+
+解密文本中提到的保险库编号是哪一个数词？ 请给出英文数词（也可写阿拉伯数字）。",NINE,NINE | Nine | 9
+CP-0095,columnar,列置换密码,medium,object,"{""keyword"": ""NORTH""}",FOSTER BOUGHT A RARE BOTTLE IN PRAGUE ON APRIL FIFTEEN,EUAETNGNIFFRG  L U LTO HRBEPEA ESBTAO R PFETO RTIAORIN,"请解读下面这段英文密文。
+采用列置换密码，密钥词为 NORTH：将文本（空格作为普通字符）按行写入 5 列的方阵，再按密钥词字母的字母顺序依次从上到下读出各列，按此顺序拼接得到密文。
+密文：
+EUAETNGNIFFRG  L U LTO HRBEPEA ESBTAO R PFETO RTIAORIN
+
+解密后，文中提到的物品是什么？ 请只给出该英文物品名称。",BOTTLE,BOTTLE | Bottle | 瓶子
+CP-0096,morse,摩斯电码,easy,date,{},THE SHIPMENT LEAVES THE VIADUCT ON FEBRUARY SEVENTEEN BEFORE NINE IN THE MORNING,- .... . / ... .... .. .--. -- . -. - / .-.. . .- ...- . ... / - .... . / ...- .. .- -.. ..- -.-. - / --- -. / ..-. . -... .-. ..- .- .-. -.-- / ... . ...- . -. - . . -. / -... . ..-. --- .-. . / -. .. -. . / .. -. / - .... . / -- --- .-. -. .. -. --.,"下面是一段被加密的英文情报。
+采用摩斯电码，字母之间用空格分隔，单词之间用 / 分隔（. 表示点，- 表示划）。
+密文：
+- .... . / ... .... .. .--. -- . -. - / .-.. . .- ...- . ... / - .... . / ...- .. .- -.. ..- -.-. - / --- -. / ..-. . -... .-. ..- .- .-. -.-- / ... . ...- . -. - . . -. / -... . ..-. --- .-. . / -. .. -. . / .. -. / - .... . / -- --- .-. -. .. -. --.
+
+密文解密后，提到的具体日期（月与日）是哪天？ 请按“月份 日期”的英文写法给出答案（例如 MARCH SEVEN）。",FEBRUARY SEVENTEEN,FEBRUARY SEVENTEEN | February Seventeen | 2月17日 | FEBRUARY 17 | 17 FEBRUARY | 17 February | FEBRUARYSEVENTEEN
+CP-0097,polybius,波利比奥斯方阵,easy,city,{},PLEASE SEND THE MEDAL TO MILLER IN WARSAW BEFORE OCTOBER ELEVEN,35 31 15 11 43 15 / 43 15 33 14 / 44 23 15 / 32 15 14 11 31 / 44 34 / 32 24 31 31 15 42 / 24 33 / 52 11 42 43 11 52 / 12 15 21 34 42 15 / 34 13 44 34 12 15 42 / 15 31 15 51 15 33,"情报员截获了一段英文密文。
+采用波利比奥斯方阵（Polybius），5×5 方阵按行填入 A–Z（I/J 合并，共 25 个字母：A=11、B=12、C=13、D=14、E=15、F=21、……），每个字母用行列坐标两位数字表示，字母之间用空格分隔，单词之间用 / 分隔。
+密文：
+35 31 15 11 43 15 / 43 15 33 14 / 44 23 15 / 32 15 14 11 31 / 44 34 / 32 24 31 31 15 42 / 24 33 / 52 11 42 43 11 52 / 12 15 21 34 42 15 / 34 13 44 34 12 15 42 / 15 31 15 51 15 33
+
+根据解密后的情报，接头城市是哪里？ 请只给出解密文本中的英文城市名。",WARSAW,WARSAW | Warsaw | 华沙
+CP-0098,atbash,埃特巴什码,easy,city,{},AGENT LOWELL WILL ARRIVE IN BOSTON ON MARCH TEN WITH CODE WORD CRIMSON,ZTVMG OLDVOO DROO ZIIREV RM YLHGLM LM NZIXS GVM DRGS XLWV DLIW XIRNHLM,"请解读下面这段英文密文。
+采用埃特巴什码（Atbash），即 A↔Z、B↔Y、C↔X，依此类推，空格保持不变。
+密文：
+ZTVMG OLDVOO DROO ZIIREV RM YLHGLM LM NZIXS GVM DRGS XLWV DLIW XIRNHLM
+
+解密后，请找出文中出现的城市名。 请只给出解密文本中的英文城市名。",BOSTON,BOSTON | Boston | 波士顿
+CP-0099,affine,仿射密码,medium,surname,"{""a"": 7, ""b"": 12}",WALSH WILL GUARD THE CHEST UNTIL THE DECEMBER FOUR DEADLINE,KMLIJ KQLL CWMBH PJO AJOIP WZPQL PJO HOAOSTOB VGWB HOMHLQZO,"下面是一段被加密的英文情报。
+采用仿射密码，加密公式为 E(x) = (7x + 12) mod 26，其中 x 为明文字母序号（A=0），空格保持不变。
+密文：
+KMLIJ KQLL CWMBH PJO AJOIP WZPQL PJO HOAOSTOB VGWB HOMHLQZO
+
+解密后，文中提到的人物姓氏是什么？ 请只给出解密文本中的英文姓氏。",WALSH,WALSH | Walsh | 沃尔什
+CP-0100,substitution,单表替换密码,medium,codeword,"{""keyword"": ""MAPLE""}",THE PASSWORD FOR THE VIADUCT IS SUMMIT AND MUST BE KEPT SECRET,TDE OMSSWNRL BNR TDE VFMLUPT FS SUJJFT MKL JUST AE HEOT SEPRET,"请解读下面这段英文密文。
+采用单表替换密码，密钥词为 MAPLE：将密钥词去重后放在最前，再把未出现的字母按 A–Z 顺序补在后面，得到 26 位密文字母表（与正常字母表按位置一一对应），空格保持不变。
+密文：
+TDE OMSSWNRL BNR TDE VFMLUPT FS SUJJFT MKL JUST AE HEOT SEPRET
+
+解密后，文中提到的口令词是什么？ 请只给出该英文口令词。",SUMMIT,SUMMIT | Summit | 峰顶
+CP-0101,railfence,栅栏密码,medium,surname,"{""rails"": 4}",NOLAN WILL GUARD THE MIRROR UNTIL THE JUNE SEVENTEEN DEADLINE,NWUHRTE TEEO IGATERONIH ESNEDANLNL R  IRULTJNEEE DIALDM  UVNL,"情报员截获了一段英文密文。
+采用栅栏密码（Z 字形），栏数为 4，空格作为普通字符参与排布。
+密文：
+NWUHRTE TEEO IGATERONIH ESNEDANLNL R  IRULTJNEEE DIALDM  UVNL
+
+解密后，文中提到的人物姓氏是什么？ 请只给出解密文本中的英文姓氏。",NOLAN,NOLAN | Nolan | 诺兰
+CP-0102,morse,摩斯电码,easy,city,{},PLEASE SEND THE PENDANT TO ASHTON IN LISBON BEFORE SEPTEMBER FIVE,.--. .-.. . .- ... . / ... . -. -.. / - .... . / .--. . -. -.. .- -. - / - --- / .- ... .... - --- -. / .. -. / .-.. .. ... -... --- -. / -... . ..-. --- .-. . / ... . .--. - . -- -... . .-. / ..-. .. ...- .,"下面是一段被加密的英文情报。
+采用摩斯电码，字母之间用空格分隔，单词之间用 / 分隔（. 表示点，- 表示划）。
+密文：
+.--. .-.. . .- ... . / ... . -. -.. / - .... . / .--. . -. -.. .- -. - / - --- / .- ... .... - --- -. / .. -. / .-.. .. ... -... --- -. / -... . ..-. --- .-. . / ... . .--. - . -- -... . .-. / ..-. .. ...- .
+
+根据解密后的情报，接头城市是哪里？ 请只给出解密文本中的英文城市名。",LISBON,LISBON | Lisbon | 里斯本
+CP-0103,columnar,列置换密码,medium,city,"{""keyword"": ""DROVE""}",PLEASE SEND THE WATCH TO MILLER IN TUNIS BEFORE APRIL EIGHTEEN,PED HMRT RRIESNEC E SOPEEESTATLINE LHL  W I UBEIGNAEHTOLNIFA T,"下面是一段被加密的英文情报。
+采用列置换密码，密钥词为 DROVE：将文本（空格作为普通字符）按行写入 5 列的方阵，再按密钥词字母的字母顺序依次从上到下读出各列，按此顺序拼接得到密文。
+密文：
+PED HMRT RRIESNEC E SOPEEESTATLINE LHL  W I UBEIGNAEHTOLNIFA T
+
+解密后，请找出文中出现的城市名。 请只给出解密文本中的英文城市名。",TUNIS,TUNIS | Tunis | 突尼斯
+CP-0104,railfence,栅栏密码,medium,city,"{""rails"": 5}",THE MEETING WILL TAKE PLACE AT THE STATION IN GDANSK AT SEVEN OCLOCK,TI AHOASLHTNLTLCTEINDN ECOEEGLAPE  T GSTVOC E IK  TSAI KAE KMWEATN N,"以下是一段经过古典密码处理的英文便条。
+采用栅栏密码（Z 字形），栏数为 5，空格作为普通字符参与排布。
+密文：
+TI AHOASLHTNLTLCTEINDN ECOEEGLAPE  T GSTVOC E IK  TSAI KAE KMWEATN N
+
+解密后，请找出文中出现的城市名。 请只给出解密文本中的英文城市名。",GDANSK,GDANSK | Gdansk | 格但斯克
+CP-0105,atbash,埃特巴什码,easy,date,{},THE INSPECTION AT THE ORCHARD IN LAGOS BEGINS ON SEPTEMBER TWENTYFIVE,GSV RMHKVXGRLM ZG GSV LIXSZIW RM OZTLH YVTRMH LM HVKGVNYVI GDVMGBUREV,"下面是一段被加密的英文情报。
+采用埃特巴什码（Atbash），即 A↔Z、B↔Y、C↔X，依此类推，空格保持不变。
+密文：
+GSV RMHKVXGRLM ZG GSV LIXSZIW RM OZTLH YVTRMH LM HVKGVNYVI GDVMGBUREV
+
+根据解密内容，行动日期是哪一天？ 请按“月份 日期”的英文写法给出答案（例如 MARCH SEVEN）。",SEPTEMBER TWENTYFIVE,SEPTEMBER TWENTYFIVE | September Twentyfive | 9月25日 | SEPTEMBER 25 | 25 SEPTEMBER | 25 September | SEPTEMBERTWENTYFIVE
+CP-0106,atbash,埃特巴什码,easy,object,{},BENTON BOUGHT A RARE COMPASS IN NAIROBI ON AUGUST FOUR,YVMGLM YLFTSG Z IZIV XLNKZHH RM MZRILYR LM ZFTFHG ULFI,"情报员截获了一段英文密文。
+采用埃特巴什码（Atbash），即 A↔Z、B↔Y、C↔X，依此类推，空格保持不变。
+密文：
+YVMGLM YLFTSG Z IZIV XLNKZHH RM MZRILYR LM ZFTFHG ULFI
+
+解密文本中出现的物品名称是什么？ 请只给出该英文物品名称。",COMPASS,COMPASS | Compass | 罗盘
+CP-0107,columnar,列置换密码,medium,surname,"{""keyword"": ""QUIET""}",GRIFFIN WILL GUARD THE RING UNTIL THE DECEMBER FIVE DEADLINE,FWG RU DBIENI  D  L MFDIGILAHNTHCREDFIUTINTEEVAERNLREGIEE  L,"请解读下面这段英文密文。
+采用列置换密码，密钥词为 QUIET：将文本（空格作为普通字符）按行写入 5 列的方阵，再按密钥词字母的字母顺序依次从上到下读出各列，按此顺序拼接得到密文。
+密文：
+FWG RU DBIENI  D  L MFDIGILAHNTHCREDFIUTINTEEVAERNLREGIEE  L
+
+根据解密内容，负责人的姓氏是？ 请只给出解密文本中的英文姓氏。",GRIFFIN,GRIFFIN | Griffin | 格里芬
+CP-0108,substitution,单表替换密码,medium,object,"{""keyword"": ""PLANET""}",THE MISSING COMPASS WAS LAST SEEN NEAR THE ABBEY IN DENVER,SCE IDRRDJB AKIMPRR WPR HPRS REEJ JEPQ SCE PLLEY DJ NEJVEQ,"情报员截获了一段英文密文。
+采用单表替换密码，密钥词为 PLANET：将密钥词去重后放在最前，再把未出现的字母按 A–Z 顺序补在后面，得到 26 位密文字母表（与正常字母表按位置一一对应），空格保持不变。
+密文：
+SCE IDRRDJB AKIMPRR WPR HPRS REEJ JEPQ SCE PLLEY DJ NEJVEQ
+
+解密后，文中提到的物品是什么？ 请只给出该英文物品名称。",COMPASS,COMPASS | Compass | 罗盘
+CP-0109,substitution,单表替换密码,medium,date,"{""keyword"": ""COBALT""}",THE SHIPMENT LEAVES THE TOWER ON MAY TEN BEFORE ELEVEN IN THE MORNING,SEL REFNJLKS ILCVLR SEL SMWLQ MK JCY SLK OLTMQL LILVLK FK SEL JMQKFKD,"请解读下面这段英文密文。
+采用单表替换密码，密钥词为 COBALT：将密钥词去重后放在最前，再把未出现的字母按 A–Z 顺序补在后面，得到 26 位密文字母表（与正常字母表按位置一一对应），空格保持不变。
+密文：
+SEL REFNJLKS ILCVLR SEL SMWLQ MK JCY SLK OLTMQL LILVLK FK SEL JMQKFKD
+
+密文解密后，提到的具体日期（月与日）是哪天？ 请按“月份 日期”的英文写法给出答案（例如 MARCH SEVEN）。",MAY TEN,MAY TEN | May Ten | 5月10日 | MAY 10 | 10 MAY | 10 May | MAYTEN
+CP-0110,substitution,单表替换密码,medium,place,"{""keyword"": ""TULIP""}",THE MEDAL IS STORED IN THE CASTLE BEHIND THE NORTH GATE IN LIMA,RCP HPITG DQ QRKOPI DJ RCP LTQRGP UPCDJI RCP JKORC BTRP DJ GDHT,"情报员截获了一段英文密文。
+采用单表替换密码，密钥词为 TULIP：将密钥词去重后放在最前，再把未出现的字母按 A–Z 顺序补在后面，得到 26 位密文字母表（与正常字母表按位置一一对应），空格保持不变。
+密文：
+RCP HPITG DQ QRKOPI DJ RCP LTQRGP UPCDJI RCP JKORC BTRP DJ GDHT
+
+根据解密内容，目标地点是哪个地方？ 请只给出该英文地点名称。",CASTLE,CASTLE | Castle | 城堡
+CP-0111,substitution,单表替换密码,medium,number,"{""keyword"": ""CRYPTO""}",THE CODE FOR VAULT FIFTEEN IS HIDDEN UNDER THE OLD MARKET,QBT YJPT OJM UCSGQ ODOQTTI DN BDPPTI SIPTM QBT JGP HCMFTQ,"下面是一段被加密的英文情报。
+采用单表替换密码，密钥词为 CRYPTO：将密钥词去重后放在最前，再把未出现的字母按 A–Z 顺序补在后面，得到 26 位密文字母表（与正常字母表按位置一一对应），空格保持不变。
+密文：
+QBT YJPT OJM UCSGQ ODOQTTI DN BDPPTI SIPTM QBT JGP HCMFTQ
+
+根据解密内容，保险库的编号是什么？ 请给出英文数词（也可写阿拉伯数字）。",FIFTEEN,FIFTEEN | Fifteen | 15
+CP-0112,morse,摩斯电码,easy,number,{},THE CODE FOR VAULT TWELVE IS HIDDEN UNDER THE OLD VIADUCT,- .... . / -.-. --- -.. . / ..-. --- .-. / ...- .- ..- .-.. - / - .-- . .-.. ...- . / .. ... / .... .. -.. -.. . -. / ..- -. -.. . .-. / - .... . / --- .-.. -.. / ...- .. .- -.. ..- -.-. -,"情报员截获了一段英文密文。
+采用摩斯电码，字母之间用空格分隔，单词之间用 / 分隔（. 表示点，- 表示划）。
+密文：
+- .... . / -.-. --- -.. . / ..-. --- .-. / ...- .- ..- .-.. - / - .-- . .-.. ...- . / .. ... / .... .. -.. -.. . -. / ..- -. -.. . .-. / - .... . / --- .-.. -.. / ...- .. .- -.. ..- -.-. -
+
+根据解密内容，保险库的编号是什么？ 请给出英文数词（也可写阿拉伯数字）。",TWELVE,TWELVE | Twelve | 12
+CP-0113,caesar,凯撒密码,easy,number,"{""shift"": 7}",VAULT TWENTY IN TUNIS OPENS WITH THE WORD COBALT,CHBSA ADLUAF PU ABUPZ VWLUZ DPAO AOL DVYK JVIHSA,"以下是一段经过古典密码处理的英文便条。
+采用凯撒密码，加密规则为每个字母向后移动 7 位（即 A→H、B→I），空格保持不变。
+密文：
+CHBSA ADLUAF PU ABUPZ VWLUZ DPAO AOL DVYK JVIHSA
+
+根据解密内容，保险库的编号是什么？ 请给出英文数词（也可写阿拉伯数字）。",TWENTY,TWENTY | Twenty | 20
+CP-0114,playfair,普莱费尔密码,hard,codeword,"{""keyword"": ""NEBULA""}",THE WORD VELVET MUST BE USED FOR THE OCTOBER TWELVE DROP IN SOFIA,POCEKTAXBNWNSOFYRLBLQUFGKTPOLIGQKLBQQZBNWNKXHTHETMCMDV,"以下是一段经过古典密码处理的英文便条。
+采用普莱费尔密码（Playfair），密钥词为 NEBULA：用密钥词构造 5×5 方阵（I/J 合并，密钥词去重后按字母序补足其余字母），加密前去掉空格，按双字母规则（同行右移、同列下移、异行异列取对角）加密，相同字母成对时中间及末尾不足时补 X。解密结果为连续字母（无空格）。
+密文：
+POCEKTAXBNWNSOFYRLBLQUFGKTPOLIGQKLBQQZBNWNKXHTHETMCMDV
+
+解密文本中作为口令的单词是什么？ 请只给出该英文口令词。",VELVET,VELVET | Velvet | 天鹅绒
+CP-0115,caesar,凯撒密码,easy,number,"{""shift"": 23}",THE CODE FOR VAULT THIRTY IS HIDDEN UNDER THE OLD LIGHTHOUSE,QEB ZLAB CLO SXRIQ QEFOQV FP EFAABK RKABO QEB LIA IFDEQELRPB,"下面是一段被加密的英文情报。
+采用凯撒密码，加密规则为每个字母向后移动 23 位（即 A→X、B→Y），空格保持不变。
+密文：
+QEB ZLAB CLO SXRIQ QEFOQV FP EFAABK RKABO QEB LIA IFDEQELRPB
+
+解密后，密码箱（保险库）的编号是多少？ 请给出英文数词（也可写阿拉伯数字）。",THIRTY,THIRTY | Thirty | 30
+CP-0116,bacon,培根密码,easy,place,{},THE ZEPHYR MAP LEADS TO THE STATION OUTSIDE SOFIA,BAABB AABBB AABAA / BBAAB AABAA ABBBB AABBB BBAAA BAAAB / ABBAA AAAAA ABBBB / ABABB AABAA AAAAA AAABB BAABA / BAABB ABBBA / BAABB AABBB AABAA / BAABA BAABB AAAAA BAABB ABAAA ABBBA ABBAB / ABBBA BABAA BAABB BAABA ABAAA AAABB AABAA / BAABA ABBBA AABAB ABAAA AAAAA,"下面是一段被加密的英文情报。
+采用培根密码（Bacon，26 字母版本），每个字母对应 5 个 A/B 符号（A=AAAAA、B=AAAAB、C=AAABA、……按二进制顺序排列），字母之间用空格分隔，单词之间用 / 分隔。
+密文：
+BAABB AABBB AABAA / BBAAB AABAA ABBBB AABBB BBAAA BAAAB / ABBAA AAAAA ABBBB / ABABB AABAA AAAAA AAABB BAABA / BAABB ABBBA / BAABB AABBB AABAA / BAABA BAABB AAAAA BAABB ABAAA ABBBA ABBAB / ABBBA BABAA BAABB BAABA ABAAA AAABB AABAA / BAABA ABBBA AABAB ABAAA AAAAA
+
+解密文本中出现的地点名称是什么？ 请只给出该英文地点名称。",STATION,STATION | Station | 车站
+CP-0117,vigenere,维吉尼亚密码,medium,place,"{""keyword"": ""LEMON""}",THE PILGRIM MAP LEADS TO THE VIADUCT OUTSIDE QUITO,ELQ DVWKDWZ XEB ZRLHE HB ELQ JVLHGQG ZYFGVOI CIVES,"以下是一段经过古典密码处理的英文便条。
+采用维吉尼亚密码，密钥为 LEMON；仅对字母按 A=0 循环移位加密，密钥字母依次循环使用，空格不参与移位。
+密文：
+ELQ DVWKDWZ XEB ZRLHE HB ELQ JVLHGQG ZYFGVOI CIVES
+
+根据解密内容，目标地点是哪个地方？ 请只给出该英文地点名称。",VIADUCT,VIADUCT | Viaduct | 高架桥
+CP-0118,polybius,波利比奥斯方阵,easy,city,{},THE MEETING WILL TAKE PLACE AT THE ORCHARD IN CAIRO AT NINE OCLOCK,44 23 15 / 32 15 15 44 24 33 22 / 52 24 31 31 / 44 11 25 15 / 35 31 11 13 15 / 11 44 / 44 23 15 / 34 42 13 23 11 42 14 / 24 33 / 13 11 24 42 34 / 11 44 / 33 24 33 15 / 34 13 31 34 13 25,"下面是一段被加密的英文情报。
+采用波利比奥斯方阵（Polybius），5×5 方阵按行填入 A–Z（I/J 合并，共 25 个字母：A=11、B=12、C=13、D=14、E=15、F=21、……），每个字母用行列坐标两位数字表示，字母之间用空格分隔，单词之间用 / 分隔。
+密文：
+44 23 15 / 32 15 15 44 24 33 22 / 52 24 31 31 / 44 11 25 15 / 35 31 11 13 15 / 11 44 / 44 23 15 / 34 42 13 23 11 42 14 / 24 33 / 13 11 24 42 34 / 11 44 / 33 24 33 15 / 34 13 31 34 13 25
+
+根据解密后的情报，接头城市是哪里？ 请只给出解密文本中的英文城市名。",CAIRO,CAIRO | Cairo | 开罗
+CP-0119,playfair,普莱费尔密码,hard,place,"{""keyword"": ""ORCHID""}",THE LANTERN MAP LEADS TO THE CASTLE OUTSIDE ATHENS,YEBMFKYMIKKESGFBBPPHYEBHBQSMDHPUUCAFEQEMLU,"请解读下面这段英文密文。
+采用普莱费尔密码（Playfair），密钥词为 ORCHID：用密钥词构造 5×5 方阵（I/J 合并，密钥词去重后按字母序补足其余字母），加密前去掉空格，按双字母规则（同行右移、同列下移、异行异列取对角）加密，相同字母成对时中间及末尾不足时补 X。解密结果为连续字母（无空格）。
+密文：
+YEBMFKYMIKKESGFBBPPHYEBHBQSMDHPUUCAFEQEMLU
+
+解密后，文中提到的地点是哪里？ 请只给出该英文地点名称。",CASTLE,CASTLE | Castle | 城堡
+CP-0120,bacon,培根密码,easy,object,{},THE MISSING CHEST WAS LAST SEEN NEAR THE MARKET IN BERLIN,BAABB AABBB AABAA / ABBAA ABAAA BAABA BAABA ABAAA ABBAB AABBA / AAABA AABBB AABAA BAABA BAABB / BABBA AAAAA BAABA / ABABB AAAAA BAABA BAABB / BAABA AABAA AABAA ABBAB / ABBAB AABAA AAAAA BAAAB / BAABB AABBB AABAA / ABBAA AAAAA BAAAB ABABA AABAA BAABB / ABAAA ABBAB / AAAAB AABAA BAAAB ABABB ABAAA ABBAB,"情报员截获了一段英文密文。
+采用培根密码（Bacon，26 字母版本），每个字母对应 5 个 A/B 符号（A=AAAAA、B=AAAAB、C=AAABA、……按二进制顺序排列），字母之间用空格分隔，单词之间用 / 分隔。
+密文：
+BAABB AABBB AABAA / ABBAA ABAAA BAABA BAABA ABAAA ABBAB AABBA / AAABA AABBB AABAA BAABA BAABB / BABBA AAAAA BAABA / ABABB AAAAA BAABA BAABB / BAABA AABAA AABAA ABBAB / ABBAB AABAA AAAAA BAAAB / BAABB AABBB AABAA / ABBAA AAAAA BAAAB ABABA AABAA BAABB / ABAAA ABBAB / AAAAB AABAA BAAAB ABABB ABAAA ABBAB
+
+解密后，文中提到的物品是什么？ 请只给出该英文物品名称。",CHEST,CHEST | Chest | 箱子
+CP-0121,substitution,单表替换密码,medium,place,"{""keyword"": ""TULIP""}",THE QUARTZ MAP LEADS TO THE ORCHARD OUTSIDE BERLIN,RCP NSTORZ HTM GPTIQ RK RCP KOLCTOI KSRQDIP UPOGDJ,"下面是一段被加密的英文情报。
+采用单表替换密码，密钥词为 TULIP：将密钥词去重后放在最前，再把未出现的字母按 A–Z 顺序补在后面，得到 26 位密文字母表（与正常字母表按位置一一对应），空格保持不变。
+密文：
+RCP NSTORZ HTM GPTIQ RK RCP KOLCTOI KSRQDIP UPOGDJ
+
+解密文本中出现的地点名称是什么？ 请只给出该英文地点名称。",ORCHARD,ORCHARD | Orchard | 果园
+CP-0122,vigenere,维吉尼亚密码,medium,object,"{""keyword"": ""VELVET""}",THE MISSING WATCH WAS LAST SEEN NEAR THE BRIDGE IN CANBERRA,OLP HMLNMYB ATOGS REL GEDO WXZR YZEK OLP WVBYKP DR VVRMZVKV,"请解读下面这段英文密文。
+采用维吉尼亚密码，密钥为 VELVET；仅对字母按 A=0 循环移位加密，密钥字母依次循环使用，空格不参与移位。
+密文：
+OLP HMLNMYB ATOGS REL GEDO WXZR YZEK OLP WVBYKP DR VVRMZVKV
+
+解密文本中出现的物品名称是什么？ 请只给出该英文物品名称。",WATCH,WATCH | Watch | 怀表
+CP-0123,bacon,培根密码,easy,city,{},PLEASE SEND THE CAMERA TO DALTON IN NAIROBI BEFORE JULY TWENTYFIVE,ABBBB ABABB AABAA AAAAA BAABA AABAA / BAABA AABAA ABBAB AAABB / BAABB AABBB AABAA / AAABA AAAAA ABBAA AABAA BAAAB AAAAA / BAABB ABBBA / AAABB AAAAA ABABB BAABB ABBBA ABBAB / ABAAA ABBAB / ABBAB AAAAA ABAAA BAAAB ABBBA AAAAB ABAAA / AAAAB AABAA AABAB ABBBA BAAAB AABAA / ABAAB BABAA ABABB BBAAA / BAABB BABBA AABAA ABBAB BAABB BBAAA AABAB ABAAA BABAB AABAA,"请解读下面这段英文密文。
+采用培根密码（Bacon，26 字母版本），每个字母对应 5 个 A/B 符号（A=AAAAA、B=AAAAB、C=AAABA、……按二进制顺序排列），字母之间用空格分隔，单词之间用 / 分隔。
+密文：
+ABBBB ABABB AABAA AAAAA BAABA AABAA / BAABA AABAA ABBAB AAABB / BAABB AABBB AABAA / AAABA AAAAA ABBAA AABAA BAAAB AAAAA / BAABB ABBBA / AAABB AAAAA ABABB BAABB ABBBA ABBAB / ABAAA ABBAB / ABBAB AAAAA ABAAA BAAAB ABBBA AAAAB ABAAA / AAAAB AABAA AABAB ABBBA BAAAB AABAA / ABAAB BABAA ABABB BBAAA / BAABB BABBA AABAA ABBAB BAABB BBAAA AABAB ABAAA BABAB AABAA
+
+解密后，请找出文中出现的城市名。 请只给出解密文本中的英文城市名。",NAIROBI,NAIROBI | Nairobi | 内罗毕
+CP-0124,bacon,培根密码,easy,codeword,{},THE PASSWORD FOR THE LIGHTHOUSE IS CRIMSON AND MUST BE KEPT SECRET,BAABB AABBB AABAA / ABBBB AAAAA BAABA BAABA BABBA ABBBA BAAAB AAABB / AABAB ABBBA BAAAB / BAABB AABBB AABAA / ABABB ABAAA AABBA AABBB BAABB AABBB ABBBA BABAA BAABA AABAA / ABAAA BAABA / AAABA BAAAB ABAAA ABBAA BAABA ABBBA ABBAB / AAAAA ABBAB AAABB / ABBAA BABAA BAABA BAABB / AAAAB AABAA / ABABA AABAA ABBBB BAABB / BAABA AABAA AAABA BAAAB AABAA BAABB,"下面是一段被加密的英文情报。
+采用培根密码（Bacon，26 字母版本），每个字母对应 5 个 A/B 符号（A=AAAAA、B=AAAAB、C=AAABA、……按二进制顺序排列），字母之间用空格分隔，单词之间用 / 分隔。
+密文：
+BAABB AABBB AABAA / ABBBB AAAAA BAABA BAABA BABBA ABBBA BAAAB AAABB / AABAB ABBBA BAAAB / BAABB AABBB AABAA / ABABB ABAAA AABBA AABBB BAABB AABBB ABBBA BABAA BAABA AABAA / ABAAA BAABA / AAABA BAAAB ABAAA ABBAA BAABA ABBBA ABBAB / AAAAA ABBAB AAABB / ABBAA BABAA BAABA BAABB / AAAAB AABAA / ABABA AABAA ABBBB BAABB / BAABA AABAA AAABA BAAAB AABAA BAABB
+
+解密后，文中提到的口令词是什么？ 请只给出该英文口令词。",CRIMSON,CRIMSON | Crimson | 绯红
+CP-0125,vigenere,维吉尼亚密码,medium,number,"{""keyword"": ""ORCHID""}",VAULT FIFTEEN IN HELSINKI OPENS WITH THE WORD ZEPHYR,JRWSB IWWVLMQ WE JLTVWEMP WSSEU DQWV KJL ERFU BLXKMI,"请解读下面这段英文密文。
+采用维吉尼亚密码，密钥为 ORCHID；仅对字母按 A=0 循环移位加密，密钥字母依次循环使用，空格不参与移位。
+密文：
+JRWSB IWWVLMQ WE JLTVWEMP WSSEU DQWV KJL ERFU BLXKMI
+
+根据解密内容，保险库的编号是什么？ 请给出英文数词（也可写阿拉伯数字）。",FIFTEEN,FIFTEEN | Fifteen | 15
+CP-0126,affine,仿射密码,medium,codeword,"{""a"": 17, ""b"": 18}",THE PASSWORD FOR THE MARKET IS NEBULA AND MUST BE KEPT SECRET,DHI NSMMCWVR ZWV DHI OSVGID YM FIJUXS SFR OUMD JI GIND MIAVID,"情报员截获了一段英文密文。
+采用仿射密码，加密公式为 E(x) = (17x + 18) mod 26，其中 x 为明文字母序号（A=0），空格保持不变。
+密文：
+DHI NSMMCWVR ZWV DHI OSVGID YM FIJUXS SFR OUMD JI GIND MIAVID
+
+解密文本中作为口令的单词是什么？ 请只给出该英文口令词。",NEBULA,NEBULA | Nebula | 星云
+CP-0127,affine,仿射密码,medium,city,"{""a"": 3, ""b"": 21}",PLEASE SEND THE MAP TO DUNCAN IN ATHENS BEFORE AUGUST SEVEN,OCHVXH XHIE AQH FVO AL EDIBVI TI VAQHIX YHKLUH VDNDXA XHGHI,"以下是一段经过古典密码处理的英文便条。
+采用仿射密码，加密公式为 E(x) = (3x + 21) mod 26，其中 x 为明文字母序号（A=0），空格保持不变。
+密文：
+OCHVXH XHIE AQH FVO AL EDIBVI TI VAQHIX YHKLUH VDNDXA XHGHI
+
+根据解密后的情报，接头城市是哪里？ 请只给出解密文本中的英文城市名。",ATHENS,ATHENS | Athens | 雅典
+CP-0128,atbash,埃特巴什码,easy,city,{},PLEASE SEND THE BOTTLE TO MERCER IN DENVER BEFORE FEBRUARY FOUR,KOVZHV HVMW GSV YLGGOV GL NVIXVI RM WVMEVI YVULIV UVYIFZIB ULFI,"请解读下面这段英文密文。
+采用埃特巴什码（Atbash），即 A↔Z、B↔Y、C↔X，依此类推，空格保持不变。
+密文：
+KOVZHV HVMW GSV YLGGOV GL NVIXVI RM WVMEVI YVULIV UVYIFZIB ULFI
+
+解密后，请找出文中出现的城市名。 请只给出解密文本中的英文城市名。",DENVER,DENVER | Denver | 丹佛
+CP-0129,playfair,普莱费尔密码,hard,city,"{""keyword"": ""SILVER""}",PLEASE SEND THE PENDANT TO BENTON IN GDANSK BEFORE APRIL FIVE,XBIDISISTRPMLTSTRBONNPDLONPOSOMAROVFDLGNDSBOASSHLELZ,"以下是一段经过古典密码处理的英文便条。
+采用普莱费尔密码（Playfair），密钥词为 SILVER：用密钥词构造 5×5 方阵（I/J 合并，密钥词去重后按字母序补足其余字母），加密前去掉空格，按双字母规则（同行右移、同列下移、异行异列取对角）加密，相同字母成对时中间及末尾不足时补 X。解密结果为连续字母（无空格）。
+密文：
+XBIDISISTRPMLTSTRBONNPDLONPOSOMAROVFDLGNDSBOASSHLELZ
+
+解密后，请找出文中出现的城市名。 请只给出解密文本中的英文城市名。",GDANSK,GDANSK | Gdansk | 格但斯克
+CP-0130,columnar,列置换密码,medium,codeword,"{""keyword"": ""BRISK""}",THE PASSWORD FOR THE CHAPEL IS QUARTZ AND MUST BE KEPT SECRET,TARR E TDTKSTES TH U MBPCPOOEPSRNS  EHSD CLQZ  EE WFHAIAAUETR,"以下是一段经过古典密码处理的英文便条。
+采用列置换密码，密钥词为 BRISK：将文本（空格作为普通字符）按行写入 5 列的方阵，再按密钥词字母的字母顺序依次从上到下读出各列，按此顺序拼接得到密文。
+密文：
+TARR E TDTKSTES TH U MBPCPOOEPSRNS  EHSD CLQZ  EE WFHAIAAUETR
+
+解密后，文中提到的口令词是什么？ 请只给出该英文口令词。",QUARTZ,QUARTZ | Quartz | 石英
+CP-0131,affine,仿射密码,medium,object,"{""a"": 3, ""b"": 17}",REED BOUGHT A RARE MAP IN TUNIS ON JULY THIRTY,QDDA UHZJMW R QRQD BRK PE WZEPT HE SZYL WMPQWL,"下面是一段被加密的英文情报。
+采用仿射密码，加密公式为 E(x) = (3x + 17) mod 26，其中 x 为明文字母序号（A=0），空格保持不变。
+密文：
+QDDA UHZJMW R QRQD BRK PE WZEPT HE SZYL WMPQWL
+
+解密文本中出现的物品名称是什么？ 请只给出该英文物品名称。",MAP,MAP | Map | 地图
+CP-0132,vigenere,维吉尼亚密码,medium,surname,"{""keyword"": ""HARBOR""}",HAYES WILL GUARD THE GUITAR UNTIL THE SEPTEMBER FOURTEEN DEADLINE,OAPFG NPLC HIRYD KIS XBIKBF LUTZM HYL SVQHVTBVS TFBRKFSE KEREZZUE,"请解读下面这段英文密文。
+采用维吉尼亚密码，密钥为 HARBOR；仅对字母按 A=0 循环移位加密，密钥字母依次循环使用，空格不参与移位。
+密文：
+OAPFG NPLC HIRYD KIS XBIKBF LUTZM HYL SVQHVTBVS TFBRKFSE KEREZZUE
+
+解密后，文中提到的人物姓氏是什么？ 请只给出解密文本中的英文姓氏。",HAYES,HAYES | Hayes | 海斯
+CP-0133,atbash,埃特巴什码,easy,number,{},VAULT THIRTY IN BRUSSELS OPENS WITH THE WORD PILGRIM,EZFOG GSRIGB RM YIFHHVOH LKVMH DRGS GSV DLIW KROTIRN,"情报员截获了一段英文密文。
+采用埃特巴什码（Atbash），即 A↔Z、B↔Y、C↔X，依此类推，空格保持不变。
+密文：
+EZFOG GSRIGB RM YIFHHVOH LKVMH DRGS GSV DLIW KROTIRN
+
+根据解密内容，保险库的编号是什么？ 请给出英文数词（也可写阿拉伯数字）。",THIRTY,THIRTY | Thirty | 30
+CP-0134,caesar,凯撒密码,easy,place,"{""shift"": 7}",THE ECLIPSE MAP LEADS TO THE BRIDGE OUTSIDE DENVER,AOL LJSPWZL THW SLHKZ AV AOL IYPKNL VBAZPKL KLUCLY,"下面是一段被加密的英文情报。
+采用凯撒密码，加密规则为每个字母向后移动 7 位（即 A→H、B→I），空格保持不变。
+密文：
+AOL LJSPWZL THW SLHKZ AV AOL IYPKNL VBAZPKL KLUCLY
+
+根据解密内容，目标地点是哪个地方？ 请只给出该英文地点名称。",BRIDGE,BRIDGE | Bridge | 桥
+CP-0135,vigenere,维吉尼亚密码,medium,surname,"{""keyword"": ""KNIGHT""}",THE MESSAGE FROM MILLER WAS DELIVERED BY A COURIER FROM DENVER ON JANUARY FIVE,DUM SLLCNOK MKYZ UOSEOE EGZ WOYQBLKOQ JE H VYHZOLK PEWS KXXIMX VG TNVAHKI SQBL,"情报员截获了一段英文密文。
+采用维吉尼亚密码，密钥为 KNIGHT；仅对字母按 A=0 循环移位加密，密钥字母依次循环使用，空格不参与移位。
+密文：
+DUM SLLCNOK MKYZ UOSEOE EGZ WOYQBLKOQ JE H VYHZOLK PEWS KXXIMX VG TNVAHKI SQBL
+
+解密文本中出现的人物姓氏是哪个？ 请只给出解密文本中的英文姓氏。",MILLER,MILLER | Miller | 米勒
+CP-0136,railfence,栅栏密码,medium,number,"{""rails"": 3}",VAULT THIRTY IN OSLO OPENS WITH THE WORD COBALT,VTI O NITW AAL HRYI SOOESWT H ODCBLUTTNLP HEROT,"情报员截获了一段英文密文。
+采用栅栏密码（Z 字形），栏数为 3，空格作为普通字符参与排布。
+密文：
+VTI O NITW AAL HRYI SOOESWT H ODCBLUTTNLP HEROT
+
+根据解密内容，保险库的编号是什么？ 请给出英文数词（也可写阿拉伯数字）。",THIRTY,THIRTY | Thirty | 30
+CP-0137,substitution,单表替换密码,medium,object,"{""keyword"": ""DRAGON""}",BARNES BOUGHT A RARE BOTTLE IN LIMA ON MARCH FOUR,RDQKOS RLUBCT D QDQO RLTTIO EK IEJD LK JDQAC NLUQ,"以下是一段经过古典密码处理的英文便条。
+采用单表替换密码，密钥词为 DRAGON：将密钥词去重后放在最前，再把未出现的字母按 A–Z 顺序补在后面，得到 26 位密文字母表（与正常字母表按位置一一对应），空格保持不变。
+密文：
+RDQKOS RLUBCT D QDQO RLTTIO EK IEJD LK JDQAC NLUQ
+
+解密后，文中提到的物品是什么？ 请只给出该英文物品名称。",BOTTLE,BOTTLE | Bottle | 瓶子
+CP-0138,morse,摩斯电码,easy,city,{},THE MEETING WILL TAKE PLACE AT THE ABBEY IN BERLIN AT FIVE OCLOCK,- .... . / -- . . - .. -. --. / .-- .. .-.. .-.. / - .- -.- . / .--. .-.. .- -.-. . / .- - / - .... . / .- -... -... . -.-- / .. -. / -... . .-. .-.. .. -. / .- - / ..-. .. ...- . / --- -.-. .-.. --- -.-. -.-,"情报员截获了一段英文密文。
+采用摩斯电码，字母之间用空格分隔，单词之间用 / 分隔（. 表示点，- 表示划）。
+密文：
+- .... . / -- . . - .. -. --. / .-- .. .-.. .-.. / - .- -.- . / .--. .-.. .- -.-. . / .- - / - .... . / .- -... -... . -.-- / .. -. / -... . .-. .-.. .. -. / .- - / ..-. .. ...- . / --- -.-. .-.. --- -.-. -.-
+
+根据解密后的情报，接头城市是哪里？ 请只给出解密文本中的英文城市名。",BERLIN,BERLIN | Berlin | 柏林
+CP-0139,caesar,凯撒密码,easy,object,"{""shift"": 17}",THE MISSING PENDANT WAS LAST SEEN NEAR THE WINDMILL IN HANOI,KYV DZJJZEX GVEUREK NRJ CRJK JVVE EVRI KYV NZEUDZCC ZE YREFZ,"以下是一段经过古典密码处理的英文便条。
+采用凯撒密码，加密规则为每个字母向后移动 17 位（即 A→R、B→S），空格保持不变。
+密文：
+KYV DZJJZEX GVEUREK NRJ CRJK JVVE EVRI KYV NZEUDZCC ZE YREFZ
+
+解密文本中出现的物品名称是什么？ 请只给出该英文物品名称。",PENDANT,PENDANT | Pendant | 吊坠
+CP-0140,columnar,列置换密码,medium,place,"{""keyword"": ""ZEBRA""}",THE KEY IS STORED IN THE LIBRARY BEHIND THE NORTH GATE IN OTTAWA,KSRN AE N  TE T HB NETT WHYSDTIYIHRANA IOIERBD HEOATE E LRHTOGIT,"下面是一段被加密的英文情报。
+采用列置换密码，密钥词为 ZEBRA：将文本（空格作为普通字符）按行写入 5 列的方阵，再按密钥词字母的字母顺序依次从上到下读出各列，按此顺序拼接得到密文。
+密文：
+KSRN AE N  TE T HB NETT WHYSDTIYIHRANA IOIERBD HEOATE E LRHTOGIT
+
+根据解密内容，目标地点是哪个地方？ 请只给出该英文地点名称。",LIBRARY,LIBRARY | Library | 图书馆
+CP-0141,railfence,栅栏密码,medium,city,"{""rails"": 3}",PLEASE SEND THE DIARY TO DUNCAN IN OTTAWA BEFORE NOVEMBER FOUR,PSETDY CITAF ERULAESN H IR ODNA NOTW EOENVME ORE DEATUN ABROBF,"请解读下面这段英文密文。
+采用栅栏密码（Z 字形），栏数为 3，空格作为普通字符参与排布。
+密文：
+PSETDY CITAF ERULAESN H IR ODNA NOTW EOENVME ORE DEATUN ABROBF
+
+解密后，请找出文中出现的城市名。 请只给出解密文本中的英文城市名。",OTTAWA,OTTAWA | Ottawa | 渥太华
+CP-0142,polybius,波利比奥斯方阵,easy,surname,{},THE MESSAGE FROM BROOKS WAS DELIVERED BY A COURIER FROM DUBLIN ON OCTOBER SIX,44 23 15 / 32 15 43 43 11 22 15 / 21 42 34 32 / 12 42 34 34 25 43 / 52 11 43 / 14 15 31 24 51 15 42 15 14 / 12 54 / 11 / 13 34 45 42 24 15 42 / 21 42 34 32 / 14 45 12 31 24 33 / 34 33 / 34 13 44 34 12 15 42 / 43 24 53,"下面是一段被加密的英文情报。
+采用波利比奥斯方阵（Polybius），5×5 方阵按行填入 A–Z（I/J 合并，共 25 个字母：A=11、B=12、C=13、D=14、E=15、F=21、……），每个字母用行列坐标两位数字表示，字母之间用空格分隔，单词之间用 / 分隔。
+密文：
+44 23 15 / 32 15 43 43 11 22 15 / 21 42 34 32 / 12 42 34 34 25 43 / 52 11 43 / 14 15 31 24 51 15 42 15 14 / 12 54 / 11 / 13 34 45 42 24 15 42 / 21 42 34 32 / 14 45 12 31 24 33 / 34 33 / 34 13 44 34 12 15 42 / 43 24 53
+
+解密后，文中提到的人物姓氏是什么？ 请只给出解密文本中的英文姓氏。",BROOKS,BROOKS | Brooks | 布鲁克斯
+CP-0143,railfence,栅栏密码,medium,codeword,"{""rails"": 3}",THE WORD TEMPEST MUST BE USED FOR THE AUGUST EIGHTEEN DROP IN ATHENS,TW P T DREG HNONHH ODTMETMS EUE O H UUTEGTE RPI TESERESUBSFTASIED AN,"下面是一段被加密的英文情报。
+采用栅栏密码（Z 字形），栏数为 3，空格作为普通字符参与排布。
+密文：
+TW P T DREG HNONHH ODTMETMS EUE O H UUTEGTE RPI TESERESUBSFTASIED AN
+
+解密后，文中提到的口令词是什么？ 请只给出该英文口令词。",TEMPEST,TEMPEST | Tempest | 暴风雨
+CP-0144,polybius,波利比奥斯方阵,easy,place,{},THE COMPASS IS STORED IN THE VIADUCT BEHIND THE NORTH GATE IN QUITO,44 23 15 / 13 34 32 35 11 43 43 / 24 43 / 43 44 34 42 15 14 / 24 33 / 44 23 15 / 51 24 11 14 45 13 44 / 12 15 23 24 33 14 / 44 23 15 / 33 34 42 44 23 / 22 11 44 15 / 24 33 / 41 45 24 44 34,"情报员截获了一段英文密文。
+采用波利比奥斯方阵（Polybius），5×5 方阵按行填入 A–Z（I/J 合并，共 25 个字母：A=11、B=12、C=13、D=14、E=15、F=21、……），每个字母用行列坐标两位数字表示，字母之间用空格分隔，单词之间用 / 分隔。
+密文：
+44 23 15 / 13 34 32 35 11 43 43 / 24 43 / 43 44 34 42 15 14 / 24 33 / 44 23 15 / 51 24 11 14 45 13 44 / 12 15 23 24 33 14 / 44 23 15 / 33 34 42 44 23 / 22 11 44 15 / 24 33 / 41 45 24 44 34
+
+根据解密内容，目标地点是哪个地方？ 请只给出该英文地点名称。",VIADUCT,VIADUCT | Viaduct | 高架桥
+CP-0145,polybius,波利比奥斯方阵,easy,date,{},THE SHIPMENT LEAVES THE VIADUCT ON DECEMBER TEN BEFORE THREE IN THE MORNING,44 23 15 / 43 23 24 35 32 15 33 44 / 31 15 11 51 15 43 / 44 23 15 / 51 24 11 14 45 13 44 / 34 33 / 14 15 13 15 32 12 15 42 / 44 15 33 / 12 15 21 34 42 15 / 44 23 42 15 15 / 24 33 / 44 23 15 / 32 34 42 33 24 33 22,"请解读下面这段英文密文。
+采用波利比奥斯方阵（Polybius），5×5 方阵按行填入 A–Z（I/J 合并，共 25 个字母：A=11、B=12、C=13、D=14、E=15、F=21、……），每个字母用行列坐标两位数字表示，字母之间用空格分隔，单词之间用 / 分隔。
+密文：
+44 23 15 / 43 23 24 35 32 15 33 44 / 31 15 11 51 15 43 / 44 23 15 / 51 24 11 14 45 13 44 / 34 33 / 14 15 13 15 32 12 15 42 / 44 15 33 / 12 15 21 34 42 15 / 44 23 42 15 15 / 24 33 / 44 23 15 / 32 34 42 33 24 33 22
+
+密文解密后，提到的具体日期（月与日）是哪天？ 请按“月份 日期”的英文写法给出答案（例如 MARCH SEVEN）。",DECEMBER TEN,DECEMBER TEN | December Ten | 12月10日 | DECEMBER 10 | 10 DECEMBER | 10 December | DECEMBERTEN
+CP-0146,morse,摩斯电码,easy,codeword,{},THE PASSWORD FOR THE CASTLE IS QUARTZ AND MUST BE KEPT SECRET,- .... . / .--. .- ... ... .-- --- .-. -.. / ..-. --- .-. / - .... . / -.-. .- ... - .-.. . / .. ... / --.- ..- .- .-. - --.. / .- -. -.. / -- ..- ... - / -... . / -.- . .--. - / ... . -.-. .-. . -,"以下是一段经过古典密码处理的英文便条。
+采用摩斯电码，字母之间用空格分隔，单词之间用 / 分隔（. 表示点，- 表示划）。
+密文：
+- .... . / .--. .- ... ... .-- --- .-. -.. / ..-. --- .-. / - .... . / -.-. .- ... - .-.. . / .. ... / --.- ..- .- .-. - --.. / .- -. -.. / -- ..- ... - / -... . / -.- . .--. - / ... . -.-. .-. . -
+
+解密后，文中提到的口令词是什么？ 请只给出该英文口令词。",QUARTZ,QUARTZ | Quartz | 石英
+CP-0147,playfair,普莱费尔密码,hard,codeword,"{""keyword"": ""COBALT""}",THE PASSWORD FOR THE ORCHARD IS VELVET AND MUST BE KEPT SECRET,HPTRFYQYBQEGBQHPDBPBMCQEMQXTCZFDLMFIPUECKRTRFPTBXKEV,"情报员截获了一段英文密文。
+采用普莱费尔密码（Playfair），密钥词为 COBALT：用密钥词构造 5×5 方阵（I/J 合并，密钥词去重后按字母序补足其余字母），加密前去掉空格，按双字母规则（同行右移、同列下移、异行异列取对角）加密，相同字母成对时中间及末尾不足时补 X。解密结果为连续字母（无空格）。
+密文：
+HPTRFYQYBQEGBQHPDBPBMCQEMQXTCZFDLMFIPUECKRTRFPTBXKEV
+
+根据解密内容，接头暗号是哪个词？ 请只给出该英文口令词。",VELVET,VELVET | Velvet | 天鹅绒
+CP-0148,caesar,凯撒密码,easy,place,"{""shift"": 14}",THE KEY IS STORED IN THE BRIDGE BEHIND THE NORTH GATE IN SEOUL,HVS YSM WG GHCFSR WB HVS PFWRUS PSVWBR HVS BCFHV UOHS WB GSCIZ,"情报员截获了一段英文密文。
+采用凯撒密码，加密规则为每个字母向后移动 14 位（即 A→O、B→P），空格保持不变。
+密文：
+HVS YSM WG GHCFSR WB HVS PFWRUS PSVWBR HVS BCFHV UOHS WB GSCIZ
+
+解密后，文中提到的地点是哪里？ 请只给出该英文地点名称。",BRIDGE,BRIDGE | Bridge | 桥
+CP-0149,vigenere,维吉尼亚密码,medium,date,"{""keyword"": ""BREEZE""}",THE SHIPMENT LEAVES THE LIBRARY ON NOVEMBER FOURTEEN BEFORE THREE IN THE MORNING,UYI WGMQDIRS PFRZIR XIV PMAVBIC SM RPMIQAIS WSYQXFVR FDJPII XGVFV MR SLF DSVMMOX,"以下是一段经过古典密码处理的英文便条。
+采用维吉尼亚密码，密钥为 BREEZE；仅对字母按 A=0 循环移位加密，密钥字母依次循环使用，空格不参与移位。
+密文：
+UYI WGMQDIRS PFRZIR XIV PMAVBIC SM RPMIQAIS WSYQXFVR FDJPII XGVFV MR SLF DSVMMOX
+
+解密后，文中约定的日期是什么？ 请按“月份 日期”的英文写法给出答案（例如 MARCH SEVEN）。",NOVEMBER FOURTEEN,NOVEMBER FOURTEEN | November Fourteen | 11月14日 | NOVEMBER 14 | 14 NOVEMBER | 14 November | NOVEMBERFOURTEEN
+CP-0150,polybius,波利比奥斯方阵,easy,object,{},THE MISSING KEY WAS LAST SEEN NEAR THE STATION IN CAIRO,44 23 15 / 32 24 43 43 24 33 22 / 25 15 54 / 52 11 43 / 31 11 43 44 / 43 15 15 33 / 33 15 11 42 / 44 23 15 / 43 44 11 44 24 34 33 / 24 33 / 13 11 24 42 34,"以下是一段经过古典密码处理的英文便条。
+采用波利比奥斯方阵（Polybius），5×5 方阵按行填入 A–Z（I/J 合并，共 25 个字母：A=11、B=12、C=13、D=14、E=15、F=21、……），每个字母用行列坐标两位数字表示，字母之间用空格分隔，单词之间用 / 分隔。
+密文：
+44 23 15 / 32 24 43 43 24 33 22 / 25 15 54 / 52 11 43 / 31 11 43 44 / 43 15 15 33 / 33 15 11 42 / 44 23 15 / 43 44 11 44 24 34 33 / 24 33 / 13 11 24 42 34
+
+解密后，文中提到的物品是什么？ 请只给出该英文物品名称。",KEY,KEY | Key | 钥匙
+CP-0151,substitution,单表替换密码,medium,city,"{""keyword"": ""ZEBRA""}",AGENT FOSTER WILL ARRIVE IN WARSAW ON AUGUST FIVE WITH CODE WORD ZEPHYR,ZDALS CMQSAP VGJJ ZPPGUA GL VZPQZV ML ZTDTQS CGUA VGSF BMRA VMPR YANFXP,"情报员截获了一段英文密文。
+采用单表替换密码，密钥词为 ZEBRA：将密钥词去重后放在最前，再把未出现的字母按 A–Z 顺序补在后面，得到 26 位密文字母表（与正常字母表按位置一一对应），空格保持不变。
+密文：
+ZDALS CMQSAP VGJJ ZPPGUA GL VZPQZV ML ZTDTQS CGUA VGSF BMRA VMPR YANFXP
+
+根据解密后的情报，接头城市是哪里？ 请只给出解密文本中的英文城市名。",WARSAW,WARSAW | Warsaw | 华沙
+CP-0152,morse,摩斯电码,easy,object,{},LOWELL BOUGHT A RARE DIARY IN DUBLIN ON AUGUST THREE,.-.. --- .-- . .-.. .-.. / -... --- ..- --. .... - / .- / .-. .- .-. . / -.. .. .- .-. -.-- / .. -. / -.. ..- -... .-.. .. -. / --- -. / .- ..- --. ..- ... - / - .... .-. . .,"情报员截获了一段英文密文。
+采用摩斯电码，字母之间用空格分隔，单词之间用 / 分隔（. 表示点，- 表示划）。
+密文：
+.-.. --- .-- . .-.. .-.. / -... --- ..- --. .... - / .- / .-. .- .-. . / -.. .. .- .-. -.-- / .. -. / -.. ..- -... .-.. .. -. / --- -. / .- ..- --. ..- ... - / - .... .-. . .
+
+解密后，文中提到的物品是什么？ 请只给出该英文物品名称。",DIARY,DIARY | Diary | 日记本
+CP-0153,substitution,单表替换密码,medium,surname,"{""keyword"": ""NEBULA""}",REED WILL GUARD THE CAMERA UNTIL THE MARCH TWELVE DEADLINE,QLLU WFII CTNQU SDL BNJLQN TKSFI SDL JNQBD SWLIVL ULNUIFKL,"以下是一段经过古典密码处理的英文便条。
+采用单表替换密码，密钥词为 NEBULA：将密钥词去重后放在最前，再把未出现的字母按 A–Z 顺序补在后面，得到 26 位密文字母表（与正常字母表按位置一一对应），空格保持不变。
+密文：
+QLLU WFII CTNQU SDL BNJLQN TKSFI SDL JNQBD SWLIVL ULNUIFKL
+
+根据解密内容，负责人的姓氏是？ 请只给出解密文本中的英文姓氏。",REED,REED | Reed | 里德
+CP-0154,columnar,列置换密码,medium,place,"{""keyword"": ""OCEAN""}",THE PILGRIM MAP LEADS TO THE ABBEY OUTSIDE DENVER, RAAO YSDRHL L HBUEVEGMETEET EPIPD A IETIM STBODN,"情报员截获了一段英文密文。
+采用列置换密码，密钥词为 OCEAN：将文本（空格作为普通字符）按行写入 5 列的方阵，再按密钥词字母的字母顺序依次从上到下读出各列，按此顺序拼接得到密文。
+密文：
+ RAAO YSDRHL L HBUEVEGMETEET EPIPD A IETIM STBODN
+
+解密文本中出现的地点名称是什么？ 请只给出该英文地点名称。",ABBEY,ABBEY | Abbey | 修道院
+CP-0155,atbash,埃特巴什码,easy,date,{},THE SHIPMENT LEAVES THE LIGHTHOUSE ON JUNE THREE BEFORE ELEVEN IN THE MORNING,GSV HSRKNVMG OVZEVH GSV ORTSGSLFHV LM QFMV GSIVV YVULIV VOVEVM RM GSV NLIMRMT,"下面是一段被加密的英文情报。
+采用埃特巴什码（Atbash），即 A↔Z、B↔Y、C↔X，依此类推，空格保持不变。
+密文：
+GSV HSRKNVMG OVZEVH GSV ORTSGSLFHV LM QFMV GSIVV YVULIV VOVEVM RM GSV NLIMRMT
+
+解密后，文中约定的日期是什么？ 请按“月份 日期”的英文写法给出答案（例如 MARCH SEVEN）。",JUNE THREE,JUNE THREE | June Three | 6月3日 | JUNE 3 | 3 JUNE | 3 June | JUNETHREE
+CP-0156,vigenere,维吉尼亚密码,medium,number,"{""keyword"": ""GARNET""}",THE CODE FOR VAULT THREE IS HIDDEN UNDER THE OLD BRIDGE,ZHV PSWK FFE ZTALK GLKKE ZF LBJDVA YGJEI GLX ULU OVBJGV,"情报员截获了一段英文密文。
+采用维吉尼亚密码，密钥为 GARNET；仅对字母按 A=0 循环移位加密，密钥字母依次循环使用，空格不参与移位。
+密文：
+ZHV PSWK FFE ZTALK GLKKE ZF LBJDVA YGJEI GLX ULU OVBJGV
+
+解密后，密码箱（保险库）的编号是多少？ 请给出英文数词（也可写阿拉伯数字）。",THREE,THREE | Three | 3
+CP-0157,affine,仿射密码,medium,codeword,"{""a"": 3, ""b"": 8}",THE WORD ECLIPSE MUST BE USED FOR THE NOVEMBER FOURTEEN DROP IN HANOI,NDU WYHR UOPGBKU SQKN LU QKUR XYH NDU VYTUSLUH XYQHNUUV RHYB GV DIVYG,"情报员截获了一段英文密文。
+采用仿射密码，加密公式为 E(x) = (3x + 8) mod 26，其中 x 为明文字母序号（A=0），空格保持不变。
+密文：
+NDU WYHR UOPGBKU SQKN LU QKUR XYH NDU VYTUSLUH XYQHNUUV RHYB GV DIVYG
+
+解密后，文中提到的口令词是什么？ 请只给出该英文口令词。",ECLIPSE,ECLIPSE | Eclipse | 日食
+CP-0158,playfair,普莱费尔密码,hard,date,"{""keyword"": ""QUARTZ""}",THE SHIPMENT LEAVES THE LIGHTHOUSE ON FEBRUARY TEN BEFORE NINE IN THE MORNING,AKZYIKLNCPQPCTYBYQKCOFHIAKMRYZPOKZDUARTXEKMCZKXDCPHODKPAKCNPAOHOIV,"情报员截获了一段英文密文。
+采用普莱费尔密码（Playfair），密钥词为 QUARTZ：用密钥词构造 5×5 方阵（I/J 合并，密钥词去重后按字母序补足其余字母），加密前去掉空格，按双字母规则（同行右移、同列下移、异行异列取对角）加密，相同字母成对时中间及末尾不足时补 X。解密结果为连续字母（无空格）。
+密文：
+AKZYIKLNCPQPCTYBYQKCOFHIAKMRYZPOKZDUARTXEKMCZKXDCPHODKPAKCNPAOHOIV
+
+根据解密内容，行动日期是哪一天？ 请按“月份 日期”的英文写法给出答案（例如 MARCH SEVEN）。",FEBRUARY TEN,FEBRUARY TEN | February Ten | 2月10日 | FEBRUARY 10 | 10 FEBRUARY | 10 February | FEBRUARYTEN
+CP-0159,caesar,凯撒密码,easy,object,"{""shift"": 19}",THE MISSING BOTTLE WAS LAST SEEN NEAR THE STATION IN QUITO,MAX FBLLBGZ UHMMEX PTL ETLM LXXG GXTK MAX LMTMBHG BG JNBMH,"情报员截获了一段英文密文。
+采用凯撒密码，加密规则为每个字母向后移动 19 位（即 A→T、B→U），空格保持不变。
+密文：
+MAX FBLLBGZ UHMMEX PTL ETLM LXXG GXTK MAX LMTMBHG BG JNBMH
+
+解密文本中出现的物品名称是什么？ 请只给出该英文物品名称。",BOTTLE,BOTTLE | Bottle | 瓶子
+CP-0160,caesar,凯撒密码,easy,object,"{""shift"": 3}",DUNCAN BOUGHT A RARE VIOLIN IN VIENNA ON MAY SEVEN,GXQFDQ ERXJKW D UDUH YLROLQ LQ YLHQQD RQ PDB VHYHQ,"以下是一段经过古典密码处理的英文便条。
+采用凯撒密码，加密规则为每个字母向后移动 3 位（即 A→D、B→E），空格保持不变。
+密文：
+GXQFDQ ERXJKW D UDUH YLROLQ LQ YLHQQD RQ PDB VHYHQ
+
+解密文本中出现的物品名称是什么？ 请只给出该英文物品名称。",VIOLIN,VIOLIN | Violin | 小提琴
